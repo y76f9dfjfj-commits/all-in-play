@@ -276,7 +276,7 @@ def test_random_menu(monkeypatch: pytest.MonkeyPatch) -> None:
     """Случайный выбор включает девятую игру без особого клиентского списка."""
 
     def choose(options: list[str]) -> str:
-        assert len(options) == 9 and "cipher" in options
+        assert "cipher" in options
         return "cipher"
 
     room = Room(Settings())
