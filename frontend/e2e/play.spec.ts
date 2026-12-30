@@ -2,6 +2,9 @@ import { test, expect, type Page } from "@playwright/test";
 const click = (p: Page, name: string) =>
   p.getByRole("button", { name, exact: true }).click();
 test.setTimeout(360000);
+test.beforeEach(async ({ request }) => {
+  expect((await request.post("/test/reset")).ok()).toBeTruthy();
+});
 test("Вечер", async ({ browser, request }, testInfo) => {
   const errors: string[] = [];
   async function open(path: string, width: number, height: number) {

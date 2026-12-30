@@ -4,6 +4,7 @@ from time import time
 from uuid import uuid4
 
 from .games.base import Action, GameSession, Invalid, Settings, View, require
+from .games.cipher import Cipher
 from .games.registry import GAMES
 
 
@@ -123,8 +124,13 @@ class Room:
         p.offline = None if online else t
         if not self.host and online:
             self.host = pid
+        if isinstance(self.game, Cipher) and self.phase in ("PLAYING", "PAUSED", "COUNTDOWN"):
+            self.game.availability(
+                {p for p in self.game.players if self.players[p].offline is None},
+                t - self.start if self.phase == "PLAYING" else self.elapsed,
+            )
         if not online and p.status == "active" and self.phase == "PLAYING":
-            if self.settings.pace == 0:
+            if self.settings.pace == 0 and not isinstance(self.game, Cipher):
                 self._pause(t, "Игрок переподключается")
             else:
                 self.requested = True
@@ -147,10 +153,17 @@ class Room:
             self.start -= self.elapsed
             self._phase("PLAYING")
             self.rev += 1
-            if any(self.players[k].offline is not None for k in self.game.players):
+            if not isinstance(self.game, Cipher) and any(
+                self.players[k].offline is not None for k in self.game.players
+            ):
                 self._pause(t, "Ждём подключения")
         if self.phase == "PLAYING":
             before = (self.game.phase, self.game.board.get("change"))
+            if isinstance(self.game, Cipher):
+                self.game.availability(
+                    {p for p in self.game.players if self.players[p].offline is None},
+                    t - self.start,
+                )
             self.game.advance(t - self.start)
             if self.game.done:
                 self._finish(t)
@@ -221,7 +234,8 @@ class Room:
             self._pause(t, "Пауза")
         elif cmd == "resume" and admin and self.phase == "PAUSED":
             require(
-                all(p.offline is None or p.status != "active" for p in self.players.values()),
+                isinstance(self.game, Cipher)
+                or all(p.offline is None or p.status != "active" for p in self.players.values()),
                 "WAIT",
             )
             self.start = t + 3

@@ -1,0 +1,129 @@
+[data-game="cipher"] {
+  --light: #387c9c;
+  --deep: #203d68;
+  --accent: #ffda7f;
+}
+.cipher-task {
+  gap: 12px;
+}
+.cipher-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.cipher-row > * {
+  width: 0;
+  flex: 1;
+  min-width: 0;
+}
+.cipher-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  width: min(100%, 220px);
+  margin: auto;
+}
+.cipher-grid > * {
+  width: 100%;
+  background: #ffffff09;
+  border-radius: 6px;
+}
+.cipher-grid svg {
+  height: 66px;
+}
+.cipher-missing {
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  color: #ffda7f;
+}
+.cipher-reference {
+  width: 130px;
+  height: 130px;
+  margin: auto;
+}
+.cipher-reference svg {
+  width: 100%;
+  height: 100%;
+}
+.cipher-maze {
+  width: 100%;
+  max-height: 260px;
+}
+.cipher-options button,
+.cipher-help {
+  min-height: 80px;
+}
+.cipher-options button {
+  padding: 8px;
+}
+.cipher-options svg {
+  width: 64px;
+  height: 70px;
+  flex-shrink: 0;
+}
+.cipher-scene {
+  min-height: 65vh;
+}
+.cipher-safe {
+  background: linear-gradient(140deg, #387c9c, #203d68);
+  border: 5px solid #9acbd9;
+  border-radius: 32px;
+  padding: 4vh 5vw;
+  box-shadow: 0 15px 0 #070e25;
+}
+.cipher-safe > svg {
+  color: #ffda7f;
+  width: 12vh;
+  height: 12vh;
+}
+.cipher-symbols {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+.cipher-symbols span {
+  display: grid;
+  place-items: center;
+  width: clamp(42px, 7vw, 110px);
+  height: clamp(56px, 9vh, 100px);
+  font-size: clamp(32px, 4vw, 70px);
+  background: #10192f;
+  border: 2px solid #8da7c0;
+  border-radius: 12px;
+}
+.cipher-symbols [data-open="true"] {
+  color: #a7eedc;
+  animation: pop 0.4s;
+}
+.cipher-open {
+  animation: cipher-unlock 0.8s both;
+  border-color: #ffda7f;
+}
+@keyframes cipher-unlock {
+  from {
+    transform: perspective(800px) rotateY(-25deg);
+  }
+  to {
+    transform: perspective(800px) rotateY(0);
+  }
+}
+.tv .games {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1vh;
+}
+.tv .tile {
+  min-height: 18vh;
+  padding: 0.35em;
+}
+.tv .tile .cover {
+  height: 9vh;
+}
+.tv .tile strong {
+  font-size: 1em;
+}
+@media (max-width: 850px) {
+  .tv .games {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

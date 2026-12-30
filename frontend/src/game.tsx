@@ -1,3 +1,4 @@
+import { Cipher } from "./cipher";
 import { Potion } from "./potion";
 import { Treasure } from "./treasure";
 import { Factory } from "./factory";
@@ -10,6 +11,7 @@ export function Game({ s, send }: { s: Snapshot; send: Send }) {
   const { board: b, players, gameId: id } = s.public,
     v = s.private;
   const reveal = b.stage === "reveal";
+  if (id === "cipher") return <Cipher s={s} send={send} />;
   if (id === "sync") {
     const Lock = b.success ? LockKeyholeOpen : LockKeyhole;
     return tv || reveal ? (
