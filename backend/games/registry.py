@@ -8,8 +8,15 @@ from .photo import Photo
 from .potion import Potion
 from .sync import Sync
 from .treasure import Treasure
+from .witnesses import Witnesses
 
 GAMES = {
+    "witnesses": GameDefinition(
+        "Свидетели",
+        "Запомните праздничные сценки и восстановите детали вместе.",
+        "Смотри на ТВ, затем ответь на свои вопросы.",
+        Witnesses,
+    ),
     "cipher": GameDefinition(
         "Взлом шифра",
         "Откройте три замка, решая головоломки вместе.",

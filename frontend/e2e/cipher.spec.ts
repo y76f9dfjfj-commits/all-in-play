@@ -107,11 +107,11 @@ test("Шифр: 2/3/4 игрока, помощь, reconnect, меню и пов�
       .fill("Друг " + i);
     await click(p, "Аватар " + (i + 1));
     await click(p, "Войти в игру");
-    await expect(p.locator(".games .tile")).toHaveCount(9);
+    await expect(p.locator(".games .tile")).toHaveCount(10);
     phones.push(p);
   }
   const host = phones[0];
-  await expect(tv.locator(".games .tile")).toHaveCount(9);
+  await expect(tv.locator(".games .tile")).toHaveCount(10);
   for (const viewport of [
     { width: 1280, height: 720 },
     { width: 1920, height: 1080 },
@@ -257,7 +257,7 @@ test("Шифр: 2/3/4 игрока, помощь, reconnect, меню и пов�
     for (const p of phones)
       expect(await p.evaluate(() => window.cipherSounds)).toBe(0);
     await click(host, "Выбрать игру");
-    await expect(tv.locator(".games .tile")).toHaveCount(9);
+    await expect(tv.locator(".games .tile")).toHaveCount(10);
   }
   // Повтор после меню, затем все три замка истекают без ответа.
   await host.locator("[data-game=cipher]").click();

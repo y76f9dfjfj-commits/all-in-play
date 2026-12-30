@@ -26,6 +26,7 @@ class Action(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True, str_max_length=100)
     action: str
     puzzleId: str = ""
+    questionId: str = ""
     optionId: str = ""
     value: str = ""
     key: str = ""
