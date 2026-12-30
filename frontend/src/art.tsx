@@ -173,6 +173,7 @@ const covers: Record<string, LucideIcon> = {
   creature: Bot,
   treasure: Compass,
   memory: Brain,
+  witnesses: Camera,
   potion: FlaskConical,
   factory: Factory,
 };

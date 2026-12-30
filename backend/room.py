@@ -6,6 +6,7 @@ from uuid import uuid4
 from .games.base import Action, GameSession, Invalid, Settings, View, require
 from .games.cipher import Cipher
 from .games.registry import GAMES
+from .games.witnesses import Witnesses
 
 
 @dataclass
@@ -115,6 +116,8 @@ class Room:
 
     def _pause(self, t: float, reason: str) -> None:
         self.elapsed = t - self.start
+        if isinstance(self.game, Witnesses):
+            self.game.pause_observation(self.elapsed)
         self.pause_reason = reason
         self._phase("PAUSED")
 
@@ -130,7 +133,7 @@ class Room:
                 t - self.start if self.phase == "PLAYING" else self.elapsed,
             )
         if not online and p.status == "active" and self.phase == "PLAYING":
-            if self.settings.pace == 0 and not isinstance(self.game, Cipher):
+            if self.settings.pace == 0 and not isinstance(self.game, (Cipher, Witnesses)):
                 self._pause(t, "Игрок переподключается")
             else:
                 self.requested = True
@@ -153,7 +156,7 @@ class Room:
             self.start -= self.elapsed
             self._phase("PLAYING")
             self.rev += 1
-            if not isinstance(self.game, Cipher) and any(
+            if not isinstance(self.game, (Cipher, Witnesses)) and any(
                 self.players[k].offline is not None for k in self.game.players
             ):
                 self._pause(t, "Ждём подключения")
@@ -162,6 +165,15 @@ class Room:
             if isinstance(self.game, Cipher):
                 self.game.availability(
                     {p for p in self.game.players if self.players[p].offline is None},
+                    t - self.start,
+                )
+            if isinstance(self.game, Witnesses):
+                self.game.availability(
+                    {
+                        p
+                        for p in self.game.players
+                        if (offline := self.players[p].offline) is None or t - offline < 15
+                    },
                     t - self.start,
                 )
             self.game.advance(t - self.start)
@@ -234,7 +246,7 @@ class Room:
             self._pause(t, "Пауза")
         elif cmd == "resume" and admin and self.phase == "PAUSED":
             require(
-                isinstance(self.game, Cipher)
+                isinstance(self.game, (Cipher, Witnesses))
                 or all(p.offline is None or p.status != "active" for p in self.players.values()),
                 "WAIT",
             )
