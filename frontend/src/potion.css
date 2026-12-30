@@ -1,0 +1,238 @@
+.potion-lab,
+.potion-phone {
+  display: grid;
+  gap: 1em;
+}
+.potion-lab [data-pot="A"],
+.potion-phone [data-pot="A"] {
+  --elixir: #6ee6cc;
+}
+.potion-lab [data-pot="B"],
+.potion-phone [data-pot="B"] {
+  --elixir: #ffc082;
+}
+.potion-lab [data-pot="C"],
+.potion-phone [data-pot="C"] {
+  --elixir: #e9a1f5;
+}
+.potion-pots,
+.potion-pick {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 1.2vw;
+}
+.potion-pots article,
+.potion-pick section {
+  border: 1px solid #8a88fc66;
+  border-radius: 22px;
+  padding: 0.7em;
+  background:
+    radial-gradient(ellipse at 50% 30%, #5e52ab66, transparent 65%),
+    linear-gradient(170deg, #353879, #211b44);
+  box-shadow: inset 0 2px 0 #ffffff17;
+}
+.potion-pots article {
+  max-width: 39vw;
+  width: 100%;
+  margin: auto;
+}
+.potion-heading,
+.potion-pick span,
+.potion-recipe span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+}
+.potion-heading {
+  font-size: 1.25em;
+  font-weight: 900;
+}
+.potion-heading b {
+  border-radius: 11px;
+  background: var(--elixir, #efa2fb);
+  color: #182149;
+  padding: 0.1em 0.45em;
+}
+.potion-recipe {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3em;
+}
+.potion-recipe span {
+  border-radius: 0.7em;
+  padding: 0.35em 0.1em;
+  background: #10083d88;
+  font-size: 0.98em;
+}
+.potion-recipe span.potion-filled {
+  background: #245662;
+  box-shadow: inset 0 0 0 2px #56e7bc;
+}
+.potion-art {
+  display: block;
+  color: var(--elixir);
+  margin: 0.4em auto;
+  width: 100%;
+  height: 28vh;
+}
+.potion-phone section {
+  text-align: center;
+}
+.potion-pick section {
+  padding: 0.35rem 0.15rem;
+  border-radius: 15px;
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+  color: var(--elixir);
+}
+.potion-pick button,
+.potion-sparks button,
+.potion-options button {
+  flex-direction: column;
+  gap: 0.15em;
+  font-size: 0.88rem;
+  color: #fff;
+  padding: 0.45rem 0.1em;
+  min-width: 0;
+}
+.potion-pick span {
+  margin: 0.5em 0;
+  flex-wrap: wrap;
+  font-size: 0.78em;
+}
+.potion-pick [aria-pressed="true"],
+.potion-sparks [aria-pressed="true"] {
+  background: #49447a;
+  box-shadow: inset 0 0 0 2px var(--elixir, #ffc082);
+}
+.potion-phone > .potion-heading {
+  font-size: 1em;
+  color: var(--soft);
+}
+.potion-phone .potion-target {
+  color: #f1adff;
+}
+.potion-sparks > div,
+.potion-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin-top: 0.7em;
+}
+.potion-options:has(button:nth-child(4)) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.potion-options button {
+  min-height: 76px;
+  font-size: 1em;
+}
+.potion-phone p {
+  text-align: center;
+}
+.potion-phone [data-group],
+.potion-recipe [data-group] {
+  --glow: #c4a4ff;
+}
+.potion-phone [data-group="Растения"],
+.potion-recipe [data-group="Растения"] {
+  --glow: #a3f19a;
+}
+.potion-phone [data-group="Порошки"],
+.potion-recipe [data-group="Порошки"] {
+  --glow: #ffe282;
+}
+.potion-phone [data-group="Эссенции"],
+.potion-recipe [data-group="Эссенции"] {
+  --glow: #92deff;
+}
+.potion-recipe svg,
+.potion-phone button svg {
+  color: var(--glow);
+  flex-shrink: 0;
+  width: 1.28em;
+  height: 1.28em;
+}
+.potion-options button svg {
+  width: 1.8em;
+  height: 1.8em;
+}
+.potion-foam {
+  animation: potion-rise 2.4s infinite ease-out;
+}
+.potion-friend {
+  transform-origin: 160px 66px;
+  animation-duration: 1.35s;
+}
+.potion-balloon {
+  animation-name: potion-swell;
+}
+.potion-twirl {
+  animation-name: potion-twirl;
+}
+.potion-stretch {
+  animation-name: potion-stretch;
+}
+.potion-tiny {
+  animation-name: potion-tiny;
+}
+.potion-hop {
+  animation-name: potion-hop;
+}
+.potion-smoke {
+  animation: potion-smoke 0.65s;
+}
+.potion-drop {
+  animation: potion-hop 0.45s;
+}
+@keyframes potion-rise {
+  to {
+    opacity: 0;
+    transform: translate(6px, -75px);
+  }
+}
+@keyframes potion-swell {
+  50% {
+    transform: scale(1.7, 1.1);
+    color: #ff97cd;
+  }
+}
+@keyframes potion-twirl {
+  50% {
+    transform: rotate(180deg);
+    color: #ffea84;
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes potion-stretch {
+  50% {
+    transform: scale(0.62, 1.22);
+    color: #a7a5ff;
+  }
+}
+@keyframes potion-tiny {
+  50% {
+    transform: scale(0.45);
+    color: #95fcb0;
+  }
+}
+@keyframes potion-hop {
+  35%,
+  70% {
+    transform: translateY(-5px) rotate(15deg);
+  }
+  50%,
+  85% {
+    transform: translateY(6px) rotate(-15deg);
+  }
+}
+@keyframes potion-smoke {
+  50% {
+    color: #82ec7b;
+    transform: scale(1.45, 0.65);
+  }
+}

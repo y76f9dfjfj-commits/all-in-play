@@ -1,0 +1,232 @@
+.tr-world {
+  position: relative;
+  isolation: isolate;
+  border-radius: 1.55em;
+  background: radial-gradient(
+    ellipse at 30% 10%,
+    #23a29b,
+    #156674 55%,
+    #10546a
+  );
+  overflow: hidden;
+  box-shadow: inset 0 0 0 3px #79ecd64d;
+  padding: 1vh 2vw 2vh;
+}
+.tr-sea {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.tr-tally,
+.tr-label,
+.tr-values,
+.tr-tally > span,
+.tr-values > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+}
+.tr-tally {
+  gap: 1.4em;
+  font-size: 1.2em;
+  min-height: 6vh;
+  color: #fff4cd;
+}
+.tr-tally progress {
+  width: 24%;
+  height: 1em;
+  accent-color: #ffce41;
+}
+.tr-tally svg,
+.tr-values svg {
+  height: 1.5em;
+  width: 1.5em;
+  color: #3a3343;
+}
+.tr-archipelago {
+  display: grid;
+  position: relative;
+  width: min(78vw, 115vh);
+  margin: auto;
+  gap: 2vh;
+  place-items: center;
+  min-height: 50vh;
+}
+.tr-archipelago[data-count="4"] {
+  width: min(72vw, 103vh);
+  gap: 1.7vh;
+}
+.tr-sector {
+  color: #492e28;
+  background: linear-gradient(130deg, #fff1ad, #e7b365);
+  border-radius: 1.3em;
+  padding: 0.6em;
+  box-shadow:
+    0 0.24em #bb7946,
+    0 0 0 0.45em #bafbe950;
+  transform: rotate(-1deg);
+  width: 95%;
+}
+.tr-sector:nth-child(even) {
+  transform: rotate(1deg);
+}
+.tr-archipelago[data-count="4"] .tr-sector {
+  padding: 0.35em;
+}
+.tr-label {
+  height: 4vh;
+  margin-bottom: 0.3em;
+}
+.tr-label strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tr-label span {
+  background: #155f5b;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 1.5em;
+  height: 1.5em;
+  flex: none;
+  color: white;
+}
+.tr-label b {
+  white-space: nowrap;
+  color: #95341d;
+}
+.tr-sector-grid {
+  display: grid;
+  gap: 0.25em;
+}
+.tr-sector .tr-sector-grid {
+  height: min(40vh, 32vw);
+  grid-auto-rows: 1fr;
+}
+.tr-archipelago[data-count="3"] .tr-sector-grid {
+  height: 31vh;
+}
+.tr-archipelago[data-count="4"] .tr-sector-grid {
+  height: 20vh;
+  gap: 0.16em;
+}
+.tr-sector-grid > * {
+  background: #fff1b1;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0.5em;
+  display: grid;
+  place-items: center;
+  color: #43353a;
+  box-shadow:
+    inset 0 -3px #b6764230,
+    0 1px 2px #5a31062b;
+  padding: 0;
+  position: relative;
+}
+.tr-sector-grid > [data-kind="closed"] {
+  background: linear-gradient(150deg, #358163, #15534b);
+  color: #c7f5c5;
+  box-shadow:
+    inset 0 -0.16em #134638,
+    inset 0 0.12em #63ad70;
+}
+.tr-sector-grid > [data-kind="hint"] {
+  background: #ffd264;
+  box-shadow:
+    inset 0 0 0 3px #fff0aa,
+    0 0 12px #ffd26488;
+}
+.tr-sector-grid svg {
+  position: absolute;
+  animation: tr-uncover 0.35s ease-out;
+}
+.tr-sector-grid button {
+  min-height: 48px;
+  aspect-ratio: 1;
+  font-size: 1.5em;
+  touch-action: manipulation;
+}
+.tr-sector-grid button:disabled {
+  opacity: 1;
+}
+.tr-sector-grid button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 1px;
+}
+.tr-flight {
+  pointer-events: none;
+  position: absolute;
+  translate: -50% -50%;
+  animation: tr-sail 0.86s ease-in-out both;
+  opacity: 0;
+  z-index: 2;
+  filter: drop-shadow(0 6px 5px #00334288);
+}
+.tr-hand {
+  display: grid;
+  gap: 0.65em;
+}
+.tr-hand .tr-sector-grid {
+  background: #ecbf73;
+  padding: 6px;
+  border-radius: 1em;
+}
+.tr-hand > .row:first-child {
+  color: #ffdc81;
+  font-size: 1.1em;
+}
+.tr-hand p {
+  text-align: center;
+  color: #f5f6fc;
+}
+.tr-values {
+  gap: 1.3em;
+  padding: 0.35em;
+  background: #f8e0ab;
+  border-radius: 1em;
+  color: #483326;
+}
+.tr-puzzle {
+  background: #126264;
+  padding: 12px;
+  border-radius: 14px;
+  text-align: center;
+  display: grid;
+  gap: 0.5em;
+}
+.tr-puzzle button {
+  flex: 1;
+  background: #fff0ab;
+  color: #15454b;
+  padding: 0.5em;
+}
+@keyframes tr-sail {
+  0% {
+    left: var(--tr-x);
+    top: var(--tr-y);
+    opacity: 1;
+    transform: rotate(-12deg);
+  }
+  45% {
+    transform: translateY(-5vh) scale(1.7);
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+@keyframes tr-uncover {
+  from {
+    transform: scale(0.55) rotate(-18deg);
+    opacity: 0.2;
+  }
+}
