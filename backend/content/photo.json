@@ -1,0 +1,890 @@
+[
+  {
+    "file": "ed05aad2ba0e.jpg",
+    "answer": "Морковь",
+    "distractors": [
+      "Перец",
+      "Тыква",
+      "Апельсин",
+      "Батат",
+      "Имбирь"
+    ],
+    "cropStages": [
+      [
+        0.09,
+        0.58,
+        0.2
+      ],
+      [
+        0.0675,
+        0.435,
+        0.4
+      ],
+      [
+        0.0337,
+        0.2175,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 726,
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "801b722462d9.jpg",
+    "answer": "Огурец",
+    "distractors": [
+      "Кабачок",
+      "Лайм",
+      "Киви",
+      "Арбуз",
+      "Авокадо"
+    ],
+    "cropStages": [
+      [
+        0.24,
+        0.47,
+        0.2
+      ],
+      [
+        0.18,
+        0.3525,
+        0.4
+      ],
+      [
+        0.09,
+        0.1762,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1837,
+    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "55087c1e2244.jpg",
+    "answer": "Цветная капуста",
+    "distractors": [
+      "Брокколи",
+      "Капуста",
+      "Облако",
+      "Попкорн",
+      "Чеснок"
+    ],
+    "cropStages": [
+      [
+        0.34,
+        0.28,
+        0.2
+      ],
+      [
+        0.255,
+        0.21,
+        0.4
+      ],
+      [
+        0.1275,
+        0.105,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1024,
+    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "f7556b10dd55.jpg",
+    "answer": "Корица",
+    "distractors": [
+      "Ваниль",
+      "Шоколад",
+      "Соломка",
+      "Корица в порошке",
+      "Имбирь"
+    ],
+    "cropStages": [
+      [
+        0.37,
+        0.34,
+        0.2
+      ],
+      [
+        0.2775,
+        0.255,
+        0.4
+      ],
+      [
+        0.1387,
+        0.1275,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 734,
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "06d784865dd5.jpg",
+    "answer": "Круассан",
+    "distractors": [
+      "Булочка",
+      "Багет",
+      "Вафля",
+      "Блин",
+      "Печенье"
+    ],
+    "cropStages": [
+      [
+        0.42,
+        0.44,
+        0.2
+      ],
+      [
+        0.315,
+        0.33,
+        0.4
+      ],
+      [
+        0.1575,
+        0.165,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+    "licence": "CC0"
+  },
+  {
+    "file": "074b5dacab15.jpg",
+    "answer": "Фламинго",
+    "distractors": [
+      "Цапля",
+      "Пеликан",
+      "Лебедь",
+      "Аист",
+      "Журавль"
+    ],
+    "cropStages": [
+      [
+        0.24,
+        0.3,
+        0.2
+      ],
+      [
+        0.18,
+        0.225,
+        0.4
+      ],
+      [
+        0.09,
+        0.1125,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 862,
+    "source": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "c6ea41499054.jpg",
+    "answer": "Гепард",
+    "distractors": [
+      "Леопард",
+      "Тигр",
+      "Ягуар",
+      "Рысь",
+      "Жираф"
+    ],
+    "cropStages": [
+      [
+        0.3,
+        0.36,
+        0.2
+      ],
+      [
+        0.225,
+        0.27,
+        0.4
+      ],
+      [
+        0.1125,
+        0.135,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "b2405f9f12fd.jpg",
+    "answer": "Кофе",
+    "distractors": [
+      "Какао",
+      "Миндаль",
+      "Фундук",
+      "Корица",
+      "Каштан"
+    ],
+    "cropStages": [
+      [
+        0.42,
+        0.31,
+        0.2
+      ],
+      [
+        0.315,
+        0.2325,
+        0.4
+      ],
+      [
+        0.1575,
+        0.1162,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "e3df25c2d318.jpg",
+    "answer": "Ёж",
+    "distractors": [
+      "Дикобраз",
+      "Шишка",
+      "Каштан",
+      "Щётка",
+      "Кактус"
+    ],
+    "cropStages": [
+      [
+        0.58,
+        0.23,
+        0.2
+      ],
+      [
+        0.435,
+        0.1725,
+        0.4
+      ],
+      [
+        0.2175,
+        0.0862,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1075,
+    "height": 846,
+    "source": "https://commons.wikimedia.org/wiki/File:Igel.JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "a07786b446a5.jpg",
+    "answer": "Апельсин",
+    "distractors": [
+      "Мандарин",
+      "Лимон",
+      "Тыква",
+      "Грейпфрут",
+      "Персик"
+    ],
+    "cropStages": [
+      [
+        0.2,
+        0.38,
+        0.2
+      ],
+      [
+        0.15,
+        0.285,
+        0.4
+      ],
+      [
+        0.075,
+        0.1425,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "765e75fdd8d6.jpg",
+    "answer": "Лимон",
+    "distractors": [
+      "Лайм",
+      "Манго",
+      "Груша",
+      "Апельсин",
+      "Яблоко"
+    ],
+    "cropStages": [
+      [
+        0.74,
+        0.44,
+        0.2
+      ],
+      [
+        0.555,
+        0.33,
+        0.4
+      ],
+      [
+        0.2775,
+        0.165,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "6640ffbe4332.jpg",
+    "answer": "Рояль",
+    "distractors": [
+      "Аккордеон",
+      "Синтезатор",
+      "Арфа",
+      "Гитара",
+      "Орган"
+    ],
+    "cropStages": [
+      [
+        0.36,
+        0.59,
+        0.2
+      ],
+      [
+        0.27,
+        0.4425,
+        0.4
+      ],
+      [
+        0.135,
+        0.2212,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1521,
+    "source": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "238ad3711a39.jpg",
+    "answer": "Ананас",
+    "distractors": [
+      "Шишка",
+      "Кактус",
+      "Дуриан",
+      "Артишок",
+      "Киви"
+    ],
+    "cropStages": [
+      [
+        0.39,
+        0.45,
+        0.2
+      ],
+      [
+        0.2925,
+        0.3375,
+        0.4
+      ],
+      [
+        0.1462,
+        0.1688,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1100,
+    "height": 738,
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "licence": "CC BY 3.0"
+  },
+  {
+    "file": "c3d7cf8003e7.jpg",
+    "answer": "Капуста",
+    "distractors": [
+      "Салат",
+      "Брокколи",
+      "Свёкла",
+      "Артишок",
+      "Цветок"
+    ],
+    "cropStages": [
+      [
+        0.38,
+        0.22,
+        0.2
+      ],
+      [
+        0.285,
+        0.165,
+        0.4
+      ],
+      [
+        0.1425,
+        0.0825,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1707,
+    "source": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var_capitata_Rubyball.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "098c3959e485.jpg",
+    "answer": "Теннисный мяч",
+    "distractors": [
+      "Лайм",
+      "Губка",
+      "Персик",
+      "Киви",
+      "Клубок"
+    ],
+    "cropStages": [
+      [
+        0.35,
+        0.37,
+        0.2
+      ],
+      [
+        0.2625,
+        0.2775,
+        0.4
+      ],
+      [
+        0.1312,
+        0.1387,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 851,
+    "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg",
+    "licence": "CC0"
+  },
+  {
+    "file": "71f42c9bb37b.jpg",
+    "answer": "Тыква",
+    "distractors": [
+      "Апельсин",
+      "Хурма",
+      "Дыня",
+      "Морковь",
+      "Перец"
+    ],
+    "cropStages": [
+      [
+        0.3,
+        0.53,
+        0.2
+      ],
+      [
+        0.225,
+        0.3975,
+        0.4
+      ],
+      [
+        0.1125,
+        0.1987,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "9da349c1a6b9.jpg",
+    "answer": "Клубника",
+    "distractors": [
+      "Малина",
+      "Помидор",
+      "Гранат",
+      "Ежевика",
+      "Вишня"
+    ],
+    "cropStages": [
+      [
+        0.45,
+        0.46,
+        0.2
+      ],
+      [
+        0.3375,
+        0.345,
+        0.4
+      ],
+      [
+        0.1688,
+        0.1725,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "cae87fefd46d.jpg",
+    "answer": "Гранат",
+    "distractors": [
+      "Помидор",
+      "Красная смородина",
+      "Малина",
+      "Арбуз",
+      "Грейпфрут"
+    ],
+    "cropStages": [
+      [
+        0.35,
+        0.45,
+        0.2
+      ],
+      [
+        0.2625,
+        0.3375,
+        0.4
+      ],
+      [
+        0.1312,
+        0.1688,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 848,
+    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "95b9f597342d.jpg",
+    "answer": "Лиса",
+    "distractors": [
+      "Собака",
+      "Белка",
+      "Волк",
+      "Рысь",
+      "Кот"
+    ],
+    "cropStages": [
+      [
+        0.5,
+        0.31,
+        0.2
+      ],
+      [
+        0.375,
+        0.2325,
+        0.4
+      ],
+      [
+        0.1875,
+        0.1162,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "98b81147ece0.jpg",
+    "answer": "Малина",
+    "distractors": [
+      "Клубника",
+      "Вишня",
+      "Ежевика",
+      "Гранат",
+      "Смородина"
+    ],
+    "cropStages": [
+      [
+        0.33,
+        0.47,
+        0.2
+      ],
+      [
+        0.2475,
+        0.3525,
+        0.4
+      ],
+      [
+        0.1237,
+        0.1762,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "1e0df9265876.jpg",
+    "answer": "Банан",
+    "distractors": [
+      "Лимон",
+      "Кабачок",
+      "Дыня",
+      "Манго",
+      "Перец"
+    ],
+    "cropStages": [
+      [
+        0.46,
+        0.64,
+        0.2
+      ],
+      [
+        0.345,
+        0.48,
+        0.4
+      ],
+      [
+        0.1725,
+        0.24,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1128,
+    "source": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "6a3616a3bc7c.jpg",
+    "answer": "Тигр",
+    "distractors": [
+      "Зебра",
+      "Гепард",
+      "Лиса",
+      "Рысь",
+      "Леопард"
+    ],
+    "cropStages": [
+      [
+        0.46,
+        0.34,
+        0.2
+      ],
+      [
+        0.345,
+        0.255,
+        0.4
+      ],
+      [
+        0.1725,
+        0.1275,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "35fd5850fe28.jpg",
+    "answer": "Арбуз",
+    "distractors": [
+      "Огурец",
+      "Дыня",
+      "Тыква",
+      "Кабачок",
+      "Лайм"
+    ],
+    "cropStages": [
+      [
+        0.31,
+        0.44,
+        0.2
+      ],
+      [
+        0.2325,
+        0.33,
+        0.4
+      ],
+      [
+        0.1162,
+        0.165,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1926,
+    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "543090456083.jpg",
+    "answer": "Помидор",
+    "distractors": [
+      "Гранат",
+      "Клубника",
+      "Перец",
+      "Вишня",
+      "Яблоко"
+    ],
+    "cropStages": [
+      [
+        0.41,
+        0.58,
+        0.2
+      ],
+      [
+        0.3075,
+        0.435,
+        0.4
+      ],
+      [
+        0.1537,
+        0.2175,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1065,
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "licence": "CC BY-SA 3.0"
+  }
+]
