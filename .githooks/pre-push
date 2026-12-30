@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+
+echo "=== Pre-push checks ==="
+
+echo "[1/4] Mypy"
+uv run --locked mypy backend
+
+echo "[2/4] Pytest"
+uv run --locked pytest -q --tb=short -p no:cacheprovider
+
+echo "[3/4] Frontend unit tests"
+npm --prefix frontend test
+
+echo "[4/4] Frontend build"
+npm --prefix frontend run build
+
+echo "=== Pre-push passed ==="
