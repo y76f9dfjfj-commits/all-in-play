@@ -1,0 +1,95 @@
+.factory-floor,
+.factory-task {
+  display: grid;
+  gap: 1em;
+}
+.factory-summary,
+.factory-ticket,
+.factory-sample,
+.factory-stock,
+.factory-work,
+.factory-meter,
+.factory-line strong,
+.factory-summary span,
+.factory-ticket strong {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+}
+.factory-line {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5em;
+}
+.factory-line section,
+.factory-task,
+.factory-stock {
+  border-radius: 1em;
+  padding: 1em;
+  background: linear-gradient(145deg, #14535a, #183342);
+  border: 1px solid #34757b;
+}
+.factory-line strong {
+  color: #93ffe7;
+}
+.factory-work {
+  height: 20vh;
+}
+.factory-box,
+.factory-shipped {
+  width: 44%;
+  text-align: center;
+  animation: pop 0.35s;
+}
+.factory-belt {
+  text-align: right;
+  border-block: 4px solid #d88a41;
+  background: repeating-linear-gradient(
+    110deg,
+    #352f36 0 15px,
+    #53403c 15px 20px
+  );
+  color: #ffd799;
+}
+.factory-meter i {
+  display: block;
+  width: 12%;
+  height: 0.5em;
+  background: #43535b;
+  border-radius: 4px;
+  margin-top: 0.7em;
+}
+.factory-meter .factory-full {
+  background: #ffbf62;
+}
+.factory-stock {
+  min-height: 14vh;
+}
+.factory-shipped {
+  max-width: 12vh;
+}
+.factory-sample svg {
+  width: 80px;
+  height: 80px;
+}
+.factory-options {
+  display: grid;
+  gap: 8px;
+}
+.factory-options svg {
+  width: 46px;
+  height: 46px;
+}
+.factory-ticket {
+  justify-content: space-between;
+}
+.factory-target {
+  font-size: 1.55em;
+}
+.factory-hint {
+  outline: 3px solid #54e7c1;
+}
+.factory-feedback {
+  min-height: 1.4em;
+}
