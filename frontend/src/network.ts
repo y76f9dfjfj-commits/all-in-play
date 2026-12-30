@@ -56,6 +56,7 @@ export type Snapshot = {
 export type Send = (action: string, payload?: View) => void;
 export const tv = location.pathname != "/play";
 const errors: Record<string, string> = {
+  NO_HINT: "Сейчас подсказки не нужны",
   ROOM_FULL: "Все четыре места заняты",
   BAD_CODE: "Проверьте код комнаты",
   TAKEN: "Аватар уже занят",

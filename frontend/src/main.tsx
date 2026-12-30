@@ -1,5 +1,5 @@
 import { Monster } from "./creative";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { QRCodeSVG } from "qrcode.react";
 import {
@@ -377,6 +377,7 @@ function Round(props: Props & { seconds: number }) {
         </h1>
         {b.target > 0 && (
           <h2>
+            {id === "cipher" && `Открыто ${b.score} из 3 замков · `}
             {b.score} / {b.target} · {Math.round(ratio * 100)}% цели{" "}
             {b.maximum > 0 && " · максимум " + b.maximum}
           </h2>
@@ -444,7 +445,12 @@ function Round(props: Props & { seconds: number }) {
       </section>
     );
   return (
-    <section data-game={id} className="stack play" data-step={b.number} data-stage={b.stage}>
+    <section
+      data-game={id}
+      className="stack play"
+      data-step={b.number}
+      data-stage={b.stage}
+    >
       <div className="row spread">
         <strong>
           {g.title} {b.total > 1 && b.number + "/" + b.total}
@@ -501,8 +507,53 @@ function App() {
     const timer = setInterval(() => setNow(Date.now()), 200);
     return () => clearInterval(timer);
   }, []);
+  const cipherCells =
+    s?.public.board.openedSymbols?.filter((x: number | null) => x !== null)
+      .length ?? 0;
+  const cipherLock = s?.public.board.lockIndex;
+  const cipherSuccess = s?.public.board.success;
+  const gameId = s?.public.gameId,
+    roundId = s?.roundId;
+  const previousCipher = useRef({
+    roundId,
+    phase,
+    stage,
+    cipherCells,
+    cipherLock,
+    online,
+  });
   useEffect(() => {
-    if (sound && online)
+    const previous = previousCipher.current;
+    previousCipher.current = {
+      roundId,
+      phase,
+      stage,
+      cipherCells,
+      cipherLock,
+      online,
+    };
+    if (gameId === "cipher") {
+      if (
+        !tv ||
+        !sound ||
+        !online ||
+        !previous.online ||
+        previous.roundId !== roundId
+      )
+        return;
+      if (phase === "RESULTS" && previous.phase !== "RESULTS") effect(770);
+      else if (phase === "PLAYING" && previous.phase === "PLAYING") {
+        if (stage === "reveal" && previous.stage !== "reveal" && cipherSuccess)
+          effect(610);
+        else if (
+          cipherLock === previous.cipherLock &&
+          cipherCells > previous.cipherCells
+        )
+          effect(490);
+      }
+      return;
+    }
+    if (tv && sound && online)
       effect(
         phase === "COUNTDOWN"
           ? 300
@@ -516,7 +567,18 @@ function App() {
                   ? 490
                   : 380,
       );
-  }, [phase, stage, score, sound, online]);
+  }, [
+    phase,
+    stage,
+    score,
+    sound,
+    online,
+    gameId,
+    roundId,
+    cipherCells,
+    cipherLock,
+    cipherSuccess,
+  ]);
   const u = s?.public,
     me = u?.players.find((p) => p.id === s?.me);
   return (
@@ -545,10 +607,18 @@ function App() {
                 </span>
                 <button
                   aria-label="Звук"
-                  onClick={() => {
+                  onClick={async () => {
+                    if (sound) {
+                      setSound(false);
+                      return;
+                    }
                     audio ??= new AudioContext();
-                    audio.resume();
-                    setSound(!sound);
+                    try {
+                      await audio.resume();
+                      setSound(audio.state === "running");
+                    } catch {
+                      setSound(false);
+                    }
                   }}
                 >
                   {sound ? <Volume2 /> : <VolumeX />}

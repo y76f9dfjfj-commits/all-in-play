@@ -79,7 +79,7 @@ class Peer:
             while True:
                 await asyncio.wait_for(self.ws.send_json(await self.queue.get()), 5)
         except (TimeoutError, RuntimeError, WebSocketDisconnect):
-            with suppress(RuntimeError):
+            with suppress(RuntimeError, WebSocketDisconnect):
                 await self.ws.close(code=1013)
 
 
@@ -298,7 +298,7 @@ def create_app(cfg: Config, clock: Callable[[], float] = monotonic) -> FastAPI:
                     if not pid and not any(not c.pid for c in peers):
                         room.last_tv = t
                     broadcast(t)
-            with suppress(RuntimeError):
+            with suppress(RuntimeError, WebSocketDisconnect):
                 await ws.close()
 
     @app.get("/")

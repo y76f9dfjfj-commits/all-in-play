@@ -1,4 +1,5 @@
 from .base import GameDefinition
+from .cipher import Cipher
 from .creature import Creature
 from .factory import Factory
 from .memory import Memory
@@ -9,6 +10,12 @@ from .sync import Sync
 from .treasure import Treasure
 
 GAMES = {
+    "cipher": GameDefinition(
+        "Взлом шифра",
+        "Откройте три замка, решая головоломки вместе.",
+        "Реши свою задачу, затем помоги друзьям.",
+        Cipher,
+    ),
     "sync": GameDefinition(
         "Синхронизация",
         "Найдите единственный символ, который есть у всех.",
