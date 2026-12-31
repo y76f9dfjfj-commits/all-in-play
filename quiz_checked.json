@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "hp-01",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут сову Гарри?",
+  "options": [
+   "Короста",
+   "Букля",
+   "Живоглот",
+   "Стрелка"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Букля.",
+  "verified": true
+ },
+ {
+  "id": "hp-02",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "С какой платформы отправляется поезд в Хогвартс?",
+  "options": [
+   "4¼",
+   "7½",
+   "9¾",
+   "10"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: 9¾.",
+  "verified": true
+ },
+ {
+  "id": "hp-03",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто приезжает за Гарри, когда ему перестают доходить письма из школы?",
+  "options": [
+   "Хагрид",
+   "Снегг",
+   "Дамблдор",
+   "Люпин"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Хагрид.",
+  "verified": true
+ },
+ {
+  "id": "hp-04",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "На каком факультете учится Гарри?",
+  "options": [
+   "Когтевран",
+   "Пуффендуй",
+   "Гриффиндор",
+   "Слизерин"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Гриффиндор.",
+  "verified": true
+ },
+ {
+  "id": "hp-05",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называется школа волшебства, где учится Гарри?",
+  "options": [
+   "Хогсмид",
+   "Дурмстранг",
+   "Шармбатон",
+   "Хогвартс"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Хогвартс.",
+  "verified": true
+ },
+ {
+  "id": "hp-06",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Где спал Гарри в доме Дурслей в начале истории?",
+  "options": [
+   "На кухне",
+   "На чердаке",
+   "В гараже",
+   "В чулане под лестницей"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: В чулане под лестницей.",
+  "verified": true
+ },
+ {
+  "id": "hp-07",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какой формы шрам у Гарри?",
+  "options": [
+   "Звезда",
+   "Молния",
+   "Спираль",
+   "Полумесяц"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Молния.",
+  "verified": true
+ },
+ {
+  "id": "hp-08",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто распределяет первокурсников по факультетам?",
+  "options": [
+   "Зеркало",
+   "Директор",
+   "Кубок огня",
+   "Распределяющая шляпа"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Распределяющая шляпа.",
+  "verified": true
+ },
+ {
+  "id": "hp-09",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут директора Хогвартса в начале истории?",
+  "options": [
+   "Грюм",
+   "Слизнорт",
+   "Фадж",
+   "Дамблдор"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Дамблдор.",
+  "verified": true
+ },
+ {
+  "id": "hp-10",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какой мяч ловит искатель в квиддиче?",
+  "options": [
+   "Квоффл",
+   "Золотой снитч",
+   "Бладжер",
+   "Напоминалку"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Золотой снитч.",
+  "verified": true
+ },
+ {
+  "id": "hp-11",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут крысу Рона?",
+  "options": [
+   "Букля",
+   "Короста",
+   "Клювокрыл",
+   "Нагайна"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Короста.",
+  "verified": true
+ },
+ {
+  "id": "hp-12",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут кота Гермионы?",
+  "options": [
+   "Живоглот",
+   "Пушок",
+   "Добби",
+   "Клык"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Живоглот.",
+  "verified": true
+ },
+ {
+  "id": "hp-13",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Сколько голов у пса Пушка?",
+  "options": [
+   "Четыре",
+   "Три",
+   "Одна",
+   "Две"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Три.",
+  "verified": true
+ },
+ {
+  "id": "hp-14",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что показывает зеркало Еиналеж?",
+  "options": [
+   "Самое заветное желание",
+   "Прошлое",
+   "Местонахождение друзей",
+   "Будущее"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Самое заветное желание.",
+  "verified": true
+ },
+ {
+  "id": "hp-15",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что ищет профессор Квиррелл в первом фильме?",
+  "options": [
+   "Крестраж",
+   "Маховик времени",
+   "Кубок огня",
+   "Философский камень"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Философский камень.",
+  "verified": true
+ },
+ {
+  "id": "hp-16",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Вместо какой шахматной фигуры играет Рон и жертвует собой?",
+  "options": [
+   "Конём",
+   "Пешкой",
+   "Слоном",
+   "Ладьёй"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Конём.",
+  "verified": true
+ },
+ {
+  "id": "hp-17",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто такой Добби?",
+  "options": [
+   "Призрак",
+   "Гоблин",
+   "Гном",
+   "Домовой эльф"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Домовой эльф.",
+  "verified": true
+ },
+ {
+  "id": "hp-18",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что освобождает Добби от службы?",
+  "options": [
+   "Письмо",
+   "Подаренный носок",
+   "Волшебная палочка",
+   "Золотая монета"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Подаренный носок.",
+  "verified": true
+ },
+ {
+  "id": "hp-19",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое чудовище скрывается в Тайной комнате?",
+  "options": [
+   "Василиск",
+   "Акромантул",
+   "Дракон",
+   "Тролль"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Василиск.",
+  "verified": true
+ },
+ {
+  "id": "hp-20",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "На чём Гарри и Рон прилетают в Хогвартс во втором фильме?",
+  "options": [
+   "На ковре",
+   "На летающей машине",
+   "На мотоцикле",
+   "На гиппогрифе"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: На летающей машине.",
+  "verified": true
+ },
+ {
+  "id": "hp-21",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут феникса Дамблдора?",
+  "options": [
+   "Клювокрыл",
+   "Арагог",
+   "Фоукс",
+   "Норберт"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Фоукс.",
+  "verified": true
+ },
+ {
+  "id": "hp-22",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Чем Гарри уничтожает дневник Тома Реддла?",
+  "options": [
+   "Мечом",
+   "Клыком василиска",
+   "Огнём",
+   "Заклинанием"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Клыком василиска.",
+  "verified": true
+ },
+ {
+  "id": "hp-23",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут отца Драко Малфоя?",
+  "options": [
+   "Люциус",
+   "Сириус",
+   "Барти",
+   "Артур"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Люциус.",
+  "verified": true
+ },
+ {
+  "id": "hp-24",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что преподаёт Римус Люпин?",
+  "options": [
+   "Травологию",
+   "Прорицания",
+   "Зельеварение",
+   "Защиту от тёмных искусств"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Защиту от тёмных искусств.",
+  "verified": true
+ },
+ {
+  "id": "hp-25",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто такой Сириус Блэк для Гарри?",
+  "options": [
+   "Крёстный отец",
+   "Дедушка",
+   "Старший брат",
+   "Родной дядя"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Крёстный отец.",
+  "verified": true
+ },
+ {
+  "id": "hp-26",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называется волшебная тюрьма?",
+  "options": [
+   "Годрикова впадина",
+   "Азкабан",
+   "Гринготтс",
+   "Нурменгард"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Азкабан.",
+  "verified": true
+ },
+ {
+  "id": "hp-27",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут гиппогрифа Хагрида?",
+  "options": [
+   "Клык",
+   "Пушок",
+   "Клювокрыл",
+   "Фоукс"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Клювокрыл.",
+  "verified": true
+ },
+ {
+  "id": "hp-28",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что помогает Гермионе посещать несколько уроков сразу?",
+  "options": [
+   "Мантия-невидимка",
+   "Маховик времени",
+   "Карта Мародёров",
+   "Омут памяти"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Маховик времени.",
+  "verified": true
+ },
+ {
+  "id": "hp-29",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что показывает Карта Мародёров?",
+  "options": [
+   "Будущее",
+   "Где находятся люди в замке",
+   "Погоду",
+   "Клады"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Где находятся люди в замке.",
+  "verified": true
+ },
+ {
+  "id": "hp-30",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое заклинание прогоняет дементоров?",
+  "options": [
+   "Экспеллиармус",
+   "Люмос",
+   "Алохомора",
+   "Экспекто патронум"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Экспекто патронум.",
+  "verified": true
+ },
+ {
+  "id": "hp-31",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какую форму принимает патронус Гарри?",
+  "options": [
+   "Оленя",
+   "Выдры",
+   "Собаки",
+   "Зайца"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Оленя.",
+  "verified": true
+ },
+ {
+  "id": "hp-32",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что едят, чтобы прийти в себя после встречи с дементором?",
+  "options": [
+   "Шоколад",
+   "Хлеб",
+   "Лимон",
+   "Мёд"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Шоколад.",
+  "verified": true
+ },
+ {
+  "id": "hp-33",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое заклинание зажигает свет на конце палочки?",
+  "options": [
+   "Акцио",
+   "Репаро",
+   "Нокс",
+   "Люмос"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Люмос.",
+  "verified": true
+ },
+ {
+  "id": "hp-34",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое заклинание притягивает предметы?",
+  "options": [
+   "Ступефай",
+   "Акцио",
+   "Протего",
+   "Люмос"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Акцио.",
+  "verified": true
+ },
+ {
+  "id": "hp-35",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое заклинание открывает замки?",
+  "options": [
+   "Репаро",
+   "Алохомора",
+   "Обливиэйт",
+   "Риддикулус"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Алохомора.",
+  "verified": true
+ },
+ {
+  "id": "hp-36",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что выбрасывает имена участников Турнира Трёх Волшебников?",
+  "options": [
+   "Кубок огня",
+   "Омут памяти",
+   "Распределяющая шляпа",
+   "Котёл"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Кубок огня.",
+  "verified": true
+ },
+ {
+  "id": "hp-37",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто из Хогвартса вместе с Гарри участвует в Турнире?",
+  "options": [
+   "Невилл Долгопупс",
+   "Седрик Диггори",
+   "Рон Уизли",
+   "Драко Малфой"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Седрик Диггори.",
+  "verified": true
+ },
+ {
+  "id": "hp-38",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "С кем Гермиона приходит на Святочный бал?",
+  "options": [
+   "С Невиллом",
+   "С Виктором Крамом",
+   "С Гарри",
+   "С Роном"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: С Виктором Крамом.",
+  "verified": true
+ },
+ {
+  "id": "hp-39",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что Гарри достаёт у дракона в первом испытании?",
+  "options": [
+   "Корону",
+   "Золотое яйцо",
+   "Меч",
+   "Кубок"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Золотое яйцо.",
+  "verified": true
+ },
+ {
+  "id": "hp-40",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что помогает Гарри дышать под водой на Турнире?",
+  "options": [
+   "Оборотное зелье",
+   "Пузырь из мыла",
+   "Жаброросли",
+   "Маска"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Жаброросли.",
+  "verified": true
+ },
+ {
+  "id": "hp-41",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называется тайное объединение учеников в пятом фильме?",
+  "options": [
+   "Орден Феникса",
+   "Пожиратели смерти",
+   "Клуб слизней",
+   "Отряд Дамблдора"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Отряд Дамблдора.",
+  "verified": true
+ },
+ {
+  "id": "hp-42",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто вводит строгие запреты в школе в пятом фильме?",
+  "options": [
+   "Помона Стебль",
+   "Минерва Макгонагалл",
+   "Молли Уизли",
+   "Долорес Амбридж"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Долорес Амбридж.",
+  "verified": true
+ },
+ {
+  "id": "hp-43",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какой цвет одежды любит Долорес Амбридж?",
+  "options": [
+   "Чёрный",
+   "Жёлтый",
+   "Зелёный",
+   "Розовый"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Розовый.",
+  "verified": true
+ },
+ {
+  "id": "hp-44",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто может видеть фестралов?",
+  "options": [
+   "Только чистокровные",
+   "Все первокурсники",
+   "Те, кто видел смерть",
+   "Только преподаватели"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Те, кто видел смерть.",
+  "verified": true
+ },
+ {
+  "id": "hp-45",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут мечтательную девочку с Когтеврана?",
+  "options": [
+   "Лаванда Браун",
+   "Полумна Лавгуд",
+   "Чжоу Чанг",
+   "Джинни Уизли"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Полумна Лавгуд.",
+  "verified": true
+ },
+ {
+  "id": "hp-46",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называется зелье удачи?",
+  "options": [
+   "Веритасерум",
+   "Оборотное зелье",
+   "Феликс Фелицис",
+   "Амортенция"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Феликс Фелицис.",
+  "verified": true
+ },
+ {
+  "id": "hp-47",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кем подписан старый учебник зельеварения, который достался Гарри?",
+  "options": [
+   "Принцем-полукровкой",
+   "Наследником",
+   "Мародёром",
+   "Тёмным лордом"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Принцем-полукровкой.",
+  "verified": true
+ },
+ {
+  "id": "hp-48",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называются предметы, хранящие части души Волан-де-Морта?",
+  "options": [
+   "Крестражи",
+   "Боггарты",
+   "Дары Смерти",
+   "Патронусы"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Крестражи.",
+  "verified": true
+ },
+ {
+  "id": "hp-49",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Что из этого входит в Дары Смерти?",
+  "options": [
+   "Меч Гриффиндора",
+   "Бузинная палочка",
+   "Маховик времени",
+   "Карта Мародёров"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Бузинная палочка.",
+  "verified": true
+ },
+ {
+  "id": "hp-50",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут змею Волан-де-Морта?",
+  "options": [
+   "Норберта",
+   "Букля",
+   "Арагог",
+   "Нагайна"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Нагайна.",
+  "verified": true
+ },
+ {
+  "id": "hp-51",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто из учеников убивает Нагайну мечом?",
+  "options": [
+   "Симус",
+   "Невилл",
+   "Рон",
+   "Драко"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Невилл.",
+  "verified": true
+ },
+ {
+  "id": "hp-52",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называется волшебный банк?",
+  "options": [
+   "Косолапсус",
+   "Азкабан",
+   "Гринготтс",
+   "Олливандер"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Гринготтс.",
+  "verified": true
+ },
+ {
+  "id": "hp-53",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто работает в банке Гринготтс?",
+  "options": [
+   "Гоблины",
+   "Кентавры",
+   "Великаны",
+   "Эльфы"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Гоблины.",
+  "verified": true
+ },
+ {
+  "id": "hp-54",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Где Гарри покупает волшебную палочку?",
+  "options": [
+   "В «Сладком королевстве»",
+   "В «Трёх мётлах»",
+   "В «Кабаньей голове»",
+   "У Олливандера"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: У Олливандера.",
+  "verified": true
+ },
+ {
+  "id": "hp-55",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как называют людей без волшебных способностей?",
+  "options": [
+   "Сквибы",
+   "Авроры",
+   "Маглы",
+   "Анимаги"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Маглы.",
+  "verified": true
+ },
+ {
+  "id": "hp-56",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "В какое животное умеет превращаться профессор Макгонагалл?",
+  "options": [
+   "В кошку",
+   "В лису",
+   "В собаку",
+   "В сову"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: В кошку.",
+  "verified": true
+ },
+ {
+  "id": "hp-57",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какой предмет преподаёт Северус Снегг в первом фильме?",
+  "options": [
+   "Зельеварение",
+   "Историю магии",
+   "Астрономию",
+   "Полёты на метле"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Зельеварение.",
+  "verified": true
+ },
+ {
+  "id": "hp-58",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Как зовут лесничего Хогвартса?",
+  "options": [
+   "Аластор Грюм",
+   "Рубеус Хагрид",
+   "Филиус Флитвик",
+   "Аргус Филч"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Рубеус Хагрид.",
+  "verified": true
+ },
+ {
+  "id": "hp-59",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Какое растение громко кричит, когда его пересаживают?",
+  "options": [
+   "Мандрагора",
+   "Гремучая ива",
+   "Дьявольские силки",
+   "Жаброросли"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Мандрагора.",
+  "verified": true
+ },
+ {
+  "id": "hp-60",
+  "topic": "potter",
+  "difficulty": "easy",
+  "question": "Кто младшая сестра Рона?",
+  "options": [
+   "Флёр",
+   "Луна",
+   "Джинни",
+   "Петунья"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Джинни.",
+  "verified": true
+ },
+ {
+  "id": "ny-01",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Куда друзья ходят 31 декабря в фильме «Ирония судьбы»?",
+  "options": [
+   "В кино",
+   "На каток",
+   "В баню",
+   "В театр"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: В баню.",
+  "verified": true
+ },
+ {
+  "id": "ny-02",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "В какой город по ошибке улетает Женя Лукашин?",
+  "options": [
+   "В Киев",
+   "В Казань",
+   "В Ленинград",
+   "В Ригу"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: В Ленинград.",
+  "verified": true
+ },
+ {
+  "id": "ny-03",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто Женя Лукашин по профессии?",
+  "options": [
+   "Архитектор",
+   "Хирург",
+   "Инженер",
+   "Учитель"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Хирург.",
+  "verified": true
+ },
+ {
+  "id": "ny-04",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кем работает Надя из «Иронии судьбы»?",
+  "options": [
+   "Учительницей",
+   "Врачом",
+   "Продавщицей",
+   "Актрисой"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Учительницей.",
+  "verified": true
+ },
+ {
+  "id": "ny-05",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут жениха Нади?",
+  "options": [
+   "Миша",
+   "Саша",
+   "Ипполит",
+   "Павлик"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Ипполит.",
+  "verified": true
+ },
+ {
+  "id": "ny-06",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "На какой улице живут и Женя, и Надя?",
+  "options": [
+   "3-я улица Строителей",
+   "2-я Заречная",
+   "Арбат",
+   "Садовая"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: 3-я улица Строителей.",
+  "verified": true
+ },
+ {
+  "id": "ny-07",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто снял «Иронию судьбы»?",
+  "options": [
+   "Марк Захаров",
+   "Эльдар Рязанов",
+   "Георгий Данелия",
+   "Леонид Гайдай"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Эльдар Рязанов.",
+  "verified": true
+ },
+ {
+  "id": "ny-08",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какое блюдо Нади называют «гадостью»?",
+  "options": [
+   "Холодец",
+   "Оливье",
+   "Заливную рыбу",
+   "Селёдку под шубой"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Заливную рыбу.",
+  "verified": true
+ },
+ {
+  "id": "ny-09",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто поёт за Надю в «Иронии судьбы»?",
+  "options": [
+   "Анна Герман",
+   "Людмила Гурченко",
+   "Эдита Пьеха",
+   "Алла Пугачёва"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Алла Пугачёва.",
+  "verified": true
+ },
+ {
+  "id": "ny-10",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какую песню поёт героиня «Карнавальной ночи»?",
+  "options": [
+   "«Голубой вагон»",
+   "«Пять минут»",
+   "«Миллион алых роз»",
+   "«Три белых коня»"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: «Пять минут».",
+  "verified": true
+ },
+ {
+  "id": "ny-11",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто сыграл Леночку в «Карнавальной ночи»?",
+  "options": [
+   "Людмила Гурченко",
+   "Наталья Варлей",
+   "Любовь Орлова",
+   "Алиса Фрейндлих"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Людмила Гурченко.",
+  "verified": true
+ },
+ {
+  "id": "ny-12",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как фамилия чиновника, которого играет Игорь Ильинский в «Карнавальной ночи»?",
+  "options": [
+   "Деточкин",
+   "Помидоров",
+   "Бубликов",
+   "Огурцов"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Огурцов.",
+  "verified": true
+ },
+ {
+  "id": "ny-13",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "О жизни на какой планете говорит лектор в «Карнавальной ночи»?",
+  "options": [
+   "На Венере",
+   "На Сатурне",
+   "На Марсе",
+   "На Юпитере"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: На Марсе.",
+  "verified": true
+ },
+ {
+  "id": "ny-14",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какая песня звучит в фильме «Чародеи»?",
+  "options": [
+   "«Песенка о медведях»",
+   "«Три белых коня»",
+   "«Прекрасное далёко»",
+   "«Пять минут»"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: «Три белых коня».",
+  "verified": true
+ },
+ {
+  "id": "ny-15",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут героиню «Чародеев», которую заколдовали?",
+  "options": [
+   "Леночка",
+   "Алёна",
+   "Надя",
+   "Настенька"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Алёна.",
+  "verified": true
+ },
+ {
+  "id": "ny-16",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут жениха Алёны в «Чародеях»?",
+  "options": [
+   "Женя",
+   "Иван",
+   "Николай",
+   "Пётр"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Иван.",
+  "verified": true
+ },
+ {
+  "id": "ny-17",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут добрую трудолюбивую девушку в «Морозко»?",
+  "options": [
+   "Настенька",
+   "Марфушенька",
+   "Алёнушка",
+   "Василиса"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Настенька.",
+  "verified": true
+ },
+ {
+  "id": "ny-18",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Во что превращается голова Ивана в «Морозко»?",
+  "options": [
+   "В ослиную",
+   "В медвежью",
+   "В козлиную",
+   "В волчью"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: В медвежью.",
+  "verified": true
+ },
+ {
+  "id": "ny-19",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что спрашивает Морозко у Настеньки?",
+  "options": [
+   "Куда путь держишь?",
+   "Чего ты хочешь?",
+   "Как тебя зовут?",
+   "Тепло ли тебе, девица?"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Тепло ли тебе, девица?.",
+  "verified": true
+ },
+ {
+  "id": "ny-20",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какой сказочный персонаж живёт в избушке на курьих ножках в «Морозко»?",
+  "options": [
+   "Змей Горыныч",
+   "Водяной",
+   "Кот в сапогах",
+   "Баба-яга"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Баба-яга.",
+  "verified": true
+ },
+ {
+  "id": "ny-21",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какие цветы нужны королеве зимой в «Двенадцати месяцах»?",
+  "options": [
+   "Васильки",
+   "Подснежники",
+   "Розы",
+   "Ромашки"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Подснежники.",
+  "verified": true
+ },
+ {
+  "id": "ny-22",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какой месяц уступает падчерице своё время ради цветов?",
+  "options": [
+   "Апрель",
+   "Сентябрь",
+   "Май",
+   "Июнь"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Апрель.",
+  "verified": true
+ },
+ {
+  "id": "ny-23",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что дарит падчерице Апрель?",
+  "options": [
+   "Колечко",
+   "Корону",
+   "Зеркальце",
+   "Платок"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Колечко.",
+  "verified": true
+ },
+ {
+  "id": "ny-24",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кого спасают Маша и Витя в новогодней сказке?",
+  "options": [
+   "Царевну-лягушку",
+   "Снежную королеву",
+   "Деда Мороза",
+   "Снегурочку"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Снегурочку.",
+  "verified": true
+ },
+ {
+  "id": "ny-25",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто похищает Снегурочку в сказке про Машу и Витю?",
+  "options": [
+   "Волк",
+   "Водяной",
+   "Кощей",
+   "Карабас"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Кощей.",
+  "verified": true
+ },
+ {
+  "id": "ny-26",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что кузнец Вакула должен достать для Оксаны?",
+  "options": [
+   "Алый цветок",
+   "Золотое яблоко",
+   "Черевички царицы",
+   "Перо жар-птицы"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Черевички царицы.",
+  "verified": true
+ },
+ {
+  "id": "ny-27",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "На ком летит Вакула в Петербург?",
+  "options": [
+   "На орле",
+   "На метле",
+   "На коне",
+   "На чёрте"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: На чёрте.",
+  "verified": true
+ },
+ {
+  "id": "ny-28",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто по профессии герой Евгения Леонова в «Зигзаге удачи»?",
+  "options": [
+   "Таксист",
+   "Фотограф",
+   "Почтальон",
+   "Повар"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Фотограф.",
+  "verified": true
+ },
+ {
+  "id": "ny-29",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что приносит герою выигрыш в «Зигзаге удачи»?",
+  "options": [
+   "Карты",
+   "Клад",
+   "Облигация",
+   "Наследство"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Облигация.",
+  "verified": true
+ },
+ {
+  "id": "ny-30",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что объединяет истории в фильме «Ёлки» (2010)?",
+  "options": [
+   "Одна школа",
+   "Один дом",
+   "Один поезд",
+   "Цепочка знакомых людей"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Цепочка знакомых людей.",
+  "verified": true
+ },
+ {
+  "id": "ny-31",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут мальчика из фильма «Один дома»?",
+  "options": [
+   "Гарри",
+   "Кевин",
+   "Чарли",
+   "Бадди"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Кевин.",
+  "verified": true
+ },
+ {
+  "id": "ny-32",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Куда улетает семья Кевина в первом фильме?",
+  "options": [
+   "В Рим",
+   "В Париж",
+   "В Лондон",
+   "Во Флориду"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: В Париж.",
+  "verified": true
+ },
+ {
+  "id": "ny-33",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "В каком городе живёт Кевин?",
+  "options": [
+   "В Майами",
+   "В Сиэтле",
+   "В Бостоне",
+   "В Чикаго"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: В Чикаго.",
+  "verified": true
+ },
+ {
+  "id": "ny-34",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Сколько грабителей пытаются забраться в дом Кевина?",
+  "options": [
+   "Три",
+   "Один",
+   "Четыре",
+   "Два"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Два.",
+  "verified": true
+ },
+ {
+  "id": "ny-35",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто играет Кевина?",
+  "options": [
+   "Дэниел Рэдклифф",
+   "Элайджа Вуд",
+   "Хэйли Джоэл Осмент",
+   "Маколей Калкин"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Маколей Калкин.",
+  "verified": true
+ },
+ {
+  "id": "ny-36",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "В каком городе оказывается Кевин во втором фильме?",
+  "options": [
+   "В Нью-Йорке",
+   "В Торонто",
+   "В Вашингтоне",
+   "В Лос-Анджелесе"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: В Нью-Йорке.",
+  "verified": true
+ },
+ {
+  "id": "ny-37",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "С какими птицами дружит женщина из парка в «Один дома 2»?",
+  "options": [
+   "С воронами",
+   "С чайками",
+   "С голубями",
+   "С утками"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: С голубями.",
+  "verified": true
+ },
+ {
+  "id": "ny-38",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какого цвета Гринч?",
+  "options": [
+   "Оранжевый",
+   "Зелёный",
+   "Фиолетовый",
+   "Синий"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Зелёный.",
+  "verified": true
+ },
+ {
+  "id": "ny-39",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут собаку Гринча?",
+  "options": [
+   "Тузик",
+   "Макс",
+   "Рекс",
+   "Бетховен"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Макс.",
+  "verified": true
+ },
+ {
+  "id": "ny-40",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто играет Гринча в фильме 2000 года?",
+  "options": [
+   "Джим Керри",
+   "Тим Аллен",
+   "Робин Уильямс",
+   "Стив Мартин"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Джим Керри.",
+  "verified": true
+ },
+ {
+  "id": "ny-41",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут девочку, которая подружилась с Гринчем?",
+  "options": [
+   "Синди Лу",
+   "Люси",
+   "Алиса",
+   "Венди"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Синди Лу.",
+  "verified": true
+ },
+ {
+  "id": "ny-42",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Куда везёт детей «Полярный экспресс»?",
+  "options": [
+   "В Лапландию на оленях",
+   "На Луну",
+   "На Северный полюс",
+   "В Нью-Йорк"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: На Северный полюс.",
+  "verified": true
+ },
+ {
+  "id": "ny-43",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какой подарок получает мальчик в «Полярном экспрессе»?",
+  "options": [
+   "Паровозик",
+   "Свисток",
+   "Бубенчик",
+   "Снежный шар"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Бубенчик.",
+  "verified": true
+ },
+ {
+  "id": "ny-44",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Какой актёр озвучил и сыграл проводника в «Полярном экспрессе»?",
+  "options": [
+   "Робин Уильямс",
+   "Брюс Уиллис",
+   "Джим Керри",
+   "Том Хэнкс"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Том Хэнкс.",
+  "verified": true
+ },
+ {
+  "id": "ny-45",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут героя фильма «Эльф»?",
+  "options": [
+   "Бадди",
+   "Джек",
+   "Кевин",
+   "Ральф"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Бадди.",
+  "verified": true
+ },
+ {
+  "id": "ny-46",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто играет главную роль в фильме «Эльф»?",
+  "options": [
+   "Адам Сэндлер",
+   "Бен Стиллер",
+   "Уилл Феррелл",
+   "Джим Керри"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Уилл Феррелл.",
+  "verified": true
+ },
+ {
+  "id": "ny-47",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто играет человека, ставшего Санта-Клаусом, в фильме 1994 года?",
+  "options": [
+   "Тим Аллен",
+   "Том Хэнкс",
+   "Дэнни Де Вито",
+   "Курт Рассел"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Тим Аллен.",
+  "verified": true
+ },
+ {
+  "id": "ny-48",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут героя «Кошмара перед Рождеством»?",
+  "options": [
+   "Виктор",
+   "Битлджус",
+   "Эдвард",
+   "Джек Скеллингтон"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Джек Скеллингтон.",
+  "verified": true
+ },
+ {
+  "id": "ny-49",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Из города какого праздника приходит Джек Скеллингтон?",
+  "options": [
+   "Хэллоуина",
+   "Пасхи",
+   "Нового года",
+   "Дня благодарения"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Хэллоуина.",
+  "verified": true
+ },
+ {
+  "id": "ny-50",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как зовут ангела в фильме «Эта замечательная жизнь»?",
+  "options": [
+   "Джордж",
+   "Сэм",
+   "Кларенс",
+   "Гарри"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Кларенс.",
+  "verified": true
+ },
+ {
+  "id": "ny-51",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что получает ангел, когда звенит колокольчик в «Этой замечательной жизни»?",
+  "options": [
+   "Нимб",
+   "Отпуск",
+   "Крылья",
+   "Арфу"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Крылья.",
+  "verified": true
+ },
+ {
+  "id": "ny-52",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "В каком городе происходит действие «Реальной любви»?",
+  "options": [
+   "В Нью-Йорке",
+   "В Дублине",
+   "В Лондоне",
+   "В Эдинбурге"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: В Лондоне.",
+  "verified": true
+ },
+ {
+  "id": "ny-53",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кого играет Хью Грант в «Реальной любви»?",
+  "options": [
+   "Музыканта",
+   "Директора школы",
+   "Писателя",
+   "Премьер-министра"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Премьер-министра.",
+  "verified": true
+ },
+ {
+  "id": "ny-54",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто из актёров сыграл Ипполита в «Иронии судьбы»?",
+  "options": [
+   "Александр Ширвиндт",
+   "Андрей Мягков",
+   "Юрий Яковлев",
+   "Андрей Миронов"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Юрий Яковлев.",
+  "verified": true
+ },
+ {
+  "id": "ny-55",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто сыграл Женю Лукашина?",
+  "options": [
+   "Олег Басилашвили",
+   "Юрий Яковлев",
+   "Андрей Мягков",
+   "Андрей Миронов"
+  ],
+  "correct": 2,
+  "explanation": "Верный ответ: Андрей Мягков.",
+  "verified": true
+ },
+ {
+  "id": "ny-56",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто сыграл Марфушеньку в «Морозко»?",
+  "options": [
+   "Инна Чурикова",
+   "Наталья Варлей",
+   "Нонна Мордюкова",
+   "Наталья Седых"
+  ],
+  "correct": 0,
+  "explanation": "Верный ответ: Инна Чурикова.",
+  "verified": true
+ },
+ {
+  "id": "ny-57",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто сыграл Ивана в «Чародеях»?",
+  "options": [
+   "Олег Янковский",
+   "Александр Абдулов",
+   "Николай Караченцов",
+   "Андрей Миронов"
+  ],
+  "correct": 1,
+  "explanation": "Верный ответ: Александр Абдулов.",
+  "verified": true
+ },
+ {
+  "id": "ny-58",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Как называется волшебный институт в «Чародеях»?",
+  "options": [
+   "НИИЧАВО",
+   "ГУМ",
+   "ВДНХ",
+   "НУИНУ"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: НУИНУ.",
+  "verified": true
+ },
+ {
+  "id": "ny-59",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Что случается с Ипполитом, когда он встаёт под душ?",
+  "options": [
+   "Он теряет очки",
+   "Отключают воду",
+   "Он поёт оперу",
+   "Он моется прямо в пальто"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Он моется прямо в пальто.",
+  "verified": true
+ },
+ {
+  "id": "ny-60",
+  "topic": "newyear",
+  "difficulty": "easy",
+  "question": "Кто сыграл Бабу-ягу в «Морозко»?",
+  "options": [
+   "Татьяна Пельтцер",
+   "Михаил Пуговкин",
+   "Фаина Раневская",
+   "Георгий Милляр"
+  ],
+  "correct": 3,
+  "explanation": "Верный ответ: Георгий Милляр.",
+  "verified": true
+ }
+]

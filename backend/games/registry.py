@@ -7,11 +7,18 @@ from .memory import Memory
 from .news import News
 from .photo import Photo
 from .potion import Potion
+from .quiz import Quiz
 from .sync import Sync
 from .treasure import Treasure
 from .witnesses import Witnesses
 
 GAMES = {
+    "quiz": GameDefinition(
+        "Волшебный новогодний квиз",
+        "Три раунда о Гарри Поттере и новогодних фильмах. Финал — очки ×2.",
+        "Совещайтесь и выбирайте одинаковый ответ. 15 вопросов, без штрафов.",
+        Quiz,
+    ),
     "clues": GameDefinition(
         "Угадай по подсказкам",
         "Обсудите личные подсказки и угадайте пять предметов вместе.",

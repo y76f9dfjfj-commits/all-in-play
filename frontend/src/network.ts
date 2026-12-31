@@ -66,6 +66,7 @@ const errors: Record<string, string> = {
   STALE_TASK: "Задание уже выполнено",
   STALE_PHASE: "Этап уже завершился",
   SLOW_DOWN: "Чуть медленнее",
+  NEED_TEAMS: "Выберите две команды по два человека",
   NEED_PLAYERS: "Нужны два участника",
   CONFIRM: "Подтвердите запуск без ответа",
 };
