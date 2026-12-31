@@ -532,6 +532,25 @@ function App() {
       cipherLock,
       online,
     };
+    if (gameId === "clues") {
+      if (
+        !tv ||
+        !sound ||
+        !online ||
+        !previous.online ||
+        previous.roundId !== roundId
+      )
+        return;
+      if (phase === "RESULTS" && previous.phase !== "RESULTS") effect(770);
+      else if (
+        phase === "PLAYING" &&
+        previous.phase === "PLAYING" &&
+        stage === "reveal" &&
+        previous.stage !== "reveal"
+      )
+        effect(cipherSuccess ? 610 : 380);
+      return;
+    }
     if (gameId === "cipher") {
       if (
         !tv ||

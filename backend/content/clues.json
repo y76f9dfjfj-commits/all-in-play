@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "kitchen-cup",
+    "name": "Чашка",
+    "category": "На кухне",
+    "properties": [
+      "красный",
+      "На кухне",
+      "Помогает есть или пить.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает есть или пить.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/kitchen-cup.svg",
+    "distractors": [
+      "kitchen-kettle",
+      "kitchen-fork",
+      "kitchen-pot",
+      "kitchen-board",
+      "kitchen-spoon"
+    ],
+    "hardDistractors": [
+      "kitchen-spoon",
+      "kitchen-bowl",
+      "kitchen-funnel",
+      "kitchen-fork",
+      "kitchen-pot"
+    ],
+    "easyDistractors": [
+      "kitchen-kettle",
+      "kitchen-fork",
+      "kitchen-funnel"
+    ]
+  },
+  {
+    "id": "kitchen-spoon",
+    "name": "Ложка",
+    "category": "На кухне",
+    "properties": [
+      "красный",
+      "На кухне",
+      "Помогает есть или пить.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает есть или пить.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/kitchen-spoon.svg",
+    "distractors": [
+      "kitchen-board",
+      "kitchen-bowl",
+      "kitchen-funnel",
+      "kitchen-kettle",
+      "kitchen-cup"
+    ],
+    "hardDistractors": [
+      "kitchen-cup",
+      "kitchen-fork",
+      "kitchen-pot",
+      "kitchen-bowl",
+      "kitchen-funnel"
+    ],
+    "easyDistractors": [
+      "kitchen-board",
+      "kitchen-bowl",
+      "kitchen-pot"
+    ]
+  },
+  {
+    "id": "kitchen-bowl",
+    "name": "Миска",
+    "category": "На кухне",
+    "properties": [
+      "синий",
+      "На кухне",
+      "Помогает есть или пить.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает есть или пить.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/kitchen-bowl.svg",
+    "distractors": [
+      "kitchen-pot",
+      "kitchen-spoon",
+      "kitchen-funnel",
+      "kitchen-kettle",
+      "kitchen-cup"
+    ],
+    "hardDistractors": [
+      "kitchen-cup",
+      "kitchen-fork",
+      "kitchen-board",
+      "kitchen-spoon",
+      "kitchen-funnel"
+    ],
+    "easyDistractors": [
+      "kitchen-pot",
+      "kitchen-spoon",
+      "kitchen-board"
+    ]
+  },
+  {
+    "id": "kitchen-fork",
+    "name": "Вилка",
+    "category": "На кухне",
+    "properties": [
+      "синий",
+      "На кухне",
+      "Помогает есть или пить.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает есть или пить.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/kitchen-fork.svg",
+    "distractors": [
+      "kitchen-funnel",
+      "kitchen-cup",
+      "kitchen-pot",
+      "kitchen-board",
+      "kitchen-spoon"
+    ],
+    "hardDistractors": [
+      "kitchen-spoon",
+      "kitchen-bowl",
+      "kitchen-kettle",
+      "kitchen-cup",
+      "kitchen-pot"
+    ],
+    "easyDistractors": [
+      "kitchen-funnel",
+      "kitchen-cup",
+      "kitchen-kettle"
+    ]
+  },
+  {
+    "id": "kitchen-funnel",
+    "name": "Воронка",
+    "category": "На кухне",
+    "properties": [
+      "красный",
+      "На кухне",
+      "Помогает готовить еду.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает готовить еду.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/kitchen-funnel.svg",
+    "distractors": [
+      "kitchen-fork",
+      "kitchen-spoon",
+      "kitchen-bowl",
+      "kitchen-kettle",
+      "kitchen-cup"
+    ],
+    "hardDistractors": [
+      "kitchen-cup",
+      "kitchen-pot",
+      "kitchen-board",
+      "kitchen-spoon",
+      "kitchen-bowl"
+    ],
+    "easyDistractors": [
+      "kitchen-fork",
+      "kitchen-spoon",
+      "kitchen-board"
+    ]
+  },
+  {
+    "id": "kitchen-pot",
+    "name": "Кастрюля",
+    "category": "На кухне",
+    "properties": [
+      "красный",
+      "На кухне",
+      "Помогает готовить еду.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает готовить еду.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/kitchen-pot.svg",
+    "distractors": [
+      "kitchen-bowl",
+      "kitchen-cup",
+      "kitchen-fork",
+      "kitchen-board",
+      "kitchen-spoon"
+    ],
+    "hardDistractors": [
+      "kitchen-spoon",
+      "kitchen-funnel",
+      "kitchen-kettle",
+      "kitchen-cup",
+      "kitchen-fork"
+    ],
+    "easyDistractors": [
+      "kitchen-bowl",
+      "kitchen-cup",
+      "kitchen-kettle"
+    ]
+  },
+  {
+    "id": "kitchen-board",
+    "name": "Разделочная доска",
+    "category": "На кухне",
+    "properties": [
+      "синий",
+      "На кухне",
+      "Помогает готовить еду.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает готовить еду.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/kitchen-board.svg",
+    "distractors": [
+      "kitchen-spoon",
+      "kitchen-cup",
+      "kitchen-fork",
+      "kitchen-pot",
+      "kitchen-bowl"
+    ],
+    "hardDistractors": [
+      "kitchen-bowl",
+      "kitchen-funnel",
+      "kitchen-kettle",
+      "kitchen-cup",
+      "kitchen-fork"
+    ],
+    "easyDistractors": [
+      "kitchen-spoon",
+      "kitchen-cup",
+      "kitchen-kettle"
+    ]
+  },
+  {
+    "id": "kitchen-kettle",
+    "name": "Чайник",
+    "category": "На кухне",
+    "properties": [
+      "синий",
+      "На кухне",
+      "Помогает готовить еду.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: на кухне.",
+      "Помогает готовить еду.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/kitchen-kettle.svg",
+    "distractors": [
+      "kitchen-cup",
+      "kitchen-spoon",
+      "kitchen-bowl",
+      "kitchen-funnel",
+      "kitchen-fork"
+    ],
+    "hardDistractors": [
+      "kitchen-fork",
+      "kitchen-pot",
+      "kitchen-board",
+      "kitchen-spoon",
+      "kitchen-bowl"
+    ],
+    "easyDistractors": [
+      "kitchen-cup",
+      "kitchen-spoon",
+      "kitchen-board"
+    ]
+  },
+  {
+    "id": "desk-pencil",
+    "name": "Карандаш",
+    "category": "На письменном столе",
+    "properties": [
+      "жёлтый",
+      "На письменном столе",
+      "Помогает рисовать.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает рисовать.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/desk-pencil.svg",
+    "distractors": [
+      "desk-folder",
+      "desk-palette",
+      "desk-case",
+      "desk-stand",
+      "desk-marker"
+    ],
+    "hardDistractors": [
+      "desk-marker",
+      "desk-brush",
+      "desk-box",
+      "desk-palette",
+      "desk-case"
+    ],
+    "easyDistractors": [
+      "desk-folder",
+      "desk-palette",
+      "desk-box"
+    ]
+  },
+  {
+    "id": "desk-marker",
+    "name": "Фломастер",
+    "category": "На письменном столе",
+    "properties": [
+      "жёлтый",
+      "На письменном столе",
+      "Помогает рисовать.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает рисовать.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/desk-marker.svg",
+    "distractors": [
+      "desk-stand",
+      "desk-brush",
+      "desk-box",
+      "desk-folder",
+      "desk-pencil"
+    ],
+    "hardDistractors": [
+      "desk-pencil",
+      "desk-palette",
+      "desk-case",
+      "desk-brush",
+      "desk-box"
+    ],
+    "easyDistractors": [
+      "desk-stand",
+      "desk-brush",
+      "desk-case"
+    ]
+  },
+  {
+    "id": "desk-brush",
+    "name": "Кисть",
+    "category": "На письменном столе",
+    "properties": [
+      "зелёный",
+      "На письменном столе",
+      "Помогает рисовать.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает рисовать.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/desk-brush.svg",
+    "distractors": [
+      "desk-case",
+      "desk-marker",
+      "desk-box",
+      "desk-folder",
+      "desk-pencil"
+    ],
+    "hardDistractors": [
+      "desk-pencil",
+      "desk-palette",
+      "desk-stand",
+      "desk-marker",
+      "desk-box"
+    ],
+    "easyDistractors": [
+      "desk-case",
+      "desk-marker",
+      "desk-stand"
+    ]
+  },
+  {
+    "id": "desk-palette",
+    "name": "Палитра",
+    "category": "На письменном столе",
+    "properties": [
+      "зелёный",
+      "На письменном столе",
+      "Помогает рисовать.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает рисовать.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/desk-palette.svg",
+    "distractors": [
+      "desk-box",
+      "desk-pencil",
+      "desk-case",
+      "desk-stand",
+      "desk-marker"
+    ],
+    "hardDistractors": [
+      "desk-marker",
+      "desk-brush",
+      "desk-folder",
+      "desk-pencil",
+      "desk-case"
+    ],
+    "easyDistractors": [
+      "desk-box",
+      "desk-pencil",
+      "desk-folder"
+    ]
+  },
+  {
+    "id": "desk-box",
+    "name": "Шкатулка",
+    "category": "На письменном столе",
+    "properties": [
+      "жёлтый",
+      "На письменном столе",
+      "Помогает хранить вещи.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает хранить вещи.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/desk-box.svg",
+    "distractors": [
+      "desk-palette",
+      "desk-marker",
+      "desk-brush",
+      "desk-folder",
+      "desk-pencil"
+    ],
+    "hardDistractors": [
+      "desk-pencil",
+      "desk-case",
+      "desk-stand",
+      "desk-marker",
+      "desk-brush"
+    ],
+    "easyDistractors": [
+      "desk-palette",
+      "desk-marker",
+      "desk-stand"
+    ]
+  },
+  {
+    "id": "desk-case",
+    "name": "Пенал",
+    "category": "На письменном столе",
+    "properties": [
+      "жёлтый",
+      "На письменном столе",
+      "Помогает хранить вещи.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает хранить вещи.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/desk-case.svg",
+    "distractors": [
+      "desk-brush",
+      "desk-pencil",
+      "desk-palette",
+      "desk-stand",
+      "desk-marker"
+    ],
+    "hardDistractors": [
+      "desk-marker",
+      "desk-box",
+      "desk-folder",
+      "desk-pencil",
+      "desk-palette"
+    ],
+    "easyDistractors": [
+      "desk-brush",
+      "desk-pencil",
+      "desk-folder"
+    ]
+  },
+  {
+    "id": "desk-stand",
+    "name": "Подставка для карандашей",
+    "category": "На письменном столе",
+    "properties": [
+      "зелёный",
+      "На письменном столе",
+      "Помогает хранить вещи.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает хранить вещи.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/desk-stand.svg",
+    "distractors": [
+      "desk-marker",
+      "desk-pencil",
+      "desk-palette",
+      "desk-case",
+      "desk-brush"
+    ],
+    "hardDistractors": [
+      "desk-brush",
+      "desk-box",
+      "desk-folder",
+      "desk-pencil",
+      "desk-palette"
+    ],
+    "easyDistractors": [
+      "desk-marker",
+      "desk-pencil",
+      "desk-folder"
+    ]
+  },
+  {
+    "id": "desk-folder",
+    "name": "Папка",
+    "category": "На письменном столе",
+    "properties": [
+      "зелёный",
+      "На письменном столе",
+      "Помогает хранить вещи.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: на письменном столе.",
+      "Помогает хранить вещи.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/desk-folder.svg",
+    "distractors": [
+      "desk-pencil",
+      "desk-marker",
+      "desk-brush",
+      "desk-box",
+      "desk-palette"
+    ],
+    "hardDistractors": [
+      "desk-palette",
+      "desk-case",
+      "desk-stand",
+      "desk-marker",
+      "desk-brush"
+    ],
+    "easyDistractors": [
+      "desk-pencil",
+      "desk-marker",
+      "desk-stand"
+    ]
+  },
+  {
+    "id": "garden-watering",
+    "name": "Лейка",
+    "category": "В саду",
+    "properties": [
+      "красный",
+      "В саду",
+      "Помогает ухаживать за растениями.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает ухаживать за растениями.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/garden-watering.svg",
+    "distractors": [
+      "garden-swing",
+      "garden-rake",
+      "garden-bench",
+      "garden-table",
+      "garden-shovel"
+    ],
+    "hardDistractors": [
+      "garden-shovel",
+      "garden-planter",
+      "garden-chair",
+      "garden-rake",
+      "garden-bench"
+    ],
+    "easyDistractors": [
+      "garden-swing",
+      "garden-rake",
+      "garden-chair"
+    ]
+  },
+  {
+    "id": "garden-shovel",
+    "name": "Лопатка",
+    "category": "В саду",
+    "properties": [
+      "красный",
+      "В саду",
+      "Помогает ухаживать за растениями.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает ухаживать за растениями.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/garden-shovel.svg",
+    "distractors": [
+      "garden-table",
+      "garden-planter",
+      "garden-chair",
+      "garden-swing",
+      "garden-watering"
+    ],
+    "hardDistractors": [
+      "garden-watering",
+      "garden-rake",
+      "garden-bench",
+      "garden-planter",
+      "garden-chair"
+    ],
+    "easyDistractors": [
+      "garden-table",
+      "garden-planter",
+      "garden-bench"
+    ]
+  },
+  {
+    "id": "garden-planter",
+    "name": "Горшок",
+    "category": "В саду",
+    "properties": [
+      "зелёный",
+      "В саду",
+      "Помогает ухаживать за растениями.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает ухаживать за растениями.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/garden-planter.svg",
+    "distractors": [
+      "garden-bench",
+      "garden-shovel",
+      "garden-chair",
+      "garden-swing",
+      "garden-watering"
+    ],
+    "hardDistractors": [
+      "garden-watering",
+      "garden-rake",
+      "garden-table",
+      "garden-shovel",
+      "garden-chair"
+    ],
+    "easyDistractors": [
+      "garden-bench",
+      "garden-shovel",
+      "garden-table"
+    ]
+  },
+  {
+    "id": "garden-rake",
+    "name": "Грабли",
+    "category": "В саду",
+    "properties": [
+      "зелёный",
+      "В саду",
+      "Помогает ухаживать за растениями.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает ухаживать за растениями.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/garden-rake.svg",
+    "distractors": [
+      "garden-chair",
+      "garden-watering",
+      "garden-bench",
+      "garden-table",
+      "garden-shovel"
+    ],
+    "hardDistractors": [
+      "garden-shovel",
+      "garden-planter",
+      "garden-swing",
+      "garden-watering",
+      "garden-bench"
+    ],
+    "easyDistractors": [
+      "garden-chair",
+      "garden-watering",
+      "garden-swing"
+    ]
+  },
+  {
+    "id": "garden-chair",
+    "name": "Стул",
+    "category": "В саду",
+    "properties": [
+      "красный",
+      "В саду",
+      "Помогает отдыхать на улице.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает отдыхать на улице.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/garden-chair.svg",
+    "distractors": [
+      "garden-rake",
+      "garden-shovel",
+      "garden-planter",
+      "garden-swing",
+      "garden-watering"
+    ],
+    "hardDistractors": [
+      "garden-watering",
+      "garden-bench",
+      "garden-table",
+      "garden-shovel",
+      "garden-planter"
+    ],
+    "easyDistractors": [
+      "garden-rake",
+      "garden-shovel",
+      "garden-table"
+    ]
+  },
+  {
+    "id": "garden-bench",
+    "name": "Скамейка",
+    "category": "В саду",
+    "properties": [
+      "красный",
+      "В саду",
+      "Помогает отдыхать на улице.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — красный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает отдыхать на улице.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/garden-bench.svg",
+    "distractors": [
+      "garden-planter",
+      "garden-watering",
+      "garden-rake",
+      "garden-table",
+      "garden-shovel"
+    ],
+    "hardDistractors": [
+      "garden-shovel",
+      "garden-chair",
+      "garden-swing",
+      "garden-watering",
+      "garden-rake"
+    ],
+    "easyDistractors": [
+      "garden-planter",
+      "garden-watering",
+      "garden-swing"
+    ]
+  },
+  {
+    "id": "garden-table",
+    "name": "Стол",
+    "category": "В саду",
+    "properties": [
+      "зелёный",
+      "В саду",
+      "Помогает отдыхать на улице.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает отдыхать на улице.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/garden-table.svg",
+    "distractors": [
+      "garden-shovel",
+      "garden-watering",
+      "garden-rake",
+      "garden-bench",
+      "garden-planter"
+    ],
+    "hardDistractors": [
+      "garden-planter",
+      "garden-chair",
+      "garden-swing",
+      "garden-watering",
+      "garden-rake"
+    ],
+    "easyDistractors": [
+      "garden-shovel",
+      "garden-watering",
+      "garden-swing"
+    ]
+  },
+  {
+    "id": "garden-swing",
+    "name": "Качели",
+    "category": "В саду",
+    "properties": [
+      "зелёный",
+      "В саду",
+      "Помогает отдыхать на улице.",
+      "Сделано из металла."
+    ],
+    "clues": [
+      "Основной цвет — зелёный.",
+      "Обычно находится здесь: в саду.",
+      "Помогает отдыхать на улице.",
+      "Сделано из металла."
+    ],
+    "image": "/assets/clues/garden-swing.svg",
+    "distractors": [
+      "garden-watering",
+      "garden-shovel",
+      "garden-planter",
+      "garden-chair",
+      "garden-rake"
+    ],
+    "hardDistractors": [
+      "garden-rake",
+      "garden-bench",
+      "garden-table",
+      "garden-shovel",
+      "garden-planter"
+    ],
+    "easyDistractors": [
+      "garden-watering",
+      "garden-shovel",
+      "garden-table"
+    ]
+  },
+  {
+    "id": "toys-car",
+    "name": "Машинка",
+    "category": "В игровой комнате",
+    "properties": [
+      "жёлтый",
+      "В игровой комнате",
+      "Подходит для игры в дорогу.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в дорогу.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/toys-car.svg",
+    "distractors": [
+      "toys-tower",
+      "toys-boat",
+      "toys-brick",
+      "toys-arch",
+      "toys-bus"
+    ],
+    "hardDistractors": [
+      "toys-bus",
+      "toys-train",
+      "toys-cube",
+      "toys-boat",
+      "toys-brick"
+    ],
+    "easyDistractors": [
+      "toys-tower",
+      "toys-boat",
+      "toys-cube"
+    ]
+  },
+  {
+    "id": "toys-bus",
+    "name": "Автобус",
+    "category": "В игровой комнате",
+    "properties": [
+      "жёлтый",
+      "В игровой комнате",
+      "Подходит для игры в дорогу.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в дорогу.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/toys-bus.svg",
+    "distractors": [
+      "toys-arch",
+      "toys-train",
+      "toys-cube",
+      "toys-tower",
+      "toys-car"
+    ],
+    "hardDistractors": [
+      "toys-car",
+      "toys-boat",
+      "toys-brick",
+      "toys-train",
+      "toys-cube"
+    ],
+    "easyDistractors": [
+      "toys-arch",
+      "toys-train",
+      "toys-brick"
+    ]
+  },
+  {
+    "id": "toys-train",
+    "name": "Паровозик",
+    "category": "В игровой комнате",
+    "properties": [
+      "синий",
+      "В игровой комнате",
+      "Подходит для игры в дорогу.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в дорогу.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/toys-train.svg",
+    "distractors": [
+      "toys-brick",
+      "toys-bus",
+      "toys-cube",
+      "toys-tower",
+      "toys-car"
+    ],
+    "hardDistractors": [
+      "toys-car",
+      "toys-boat",
+      "toys-arch",
+      "toys-bus",
+      "toys-cube"
+    ],
+    "easyDistractors": [
+      "toys-brick",
+      "toys-bus",
+      "toys-arch"
+    ]
+  },
+  {
+    "id": "toys-boat",
+    "name": "Кораблик",
+    "category": "В игровой комнате",
+    "properties": [
+      "синий",
+      "В игровой комнате",
+      "Подходит для игры в дорогу.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в дорогу.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/toys-boat.svg",
+    "distractors": [
+      "toys-cube",
+      "toys-car",
+      "toys-brick",
+      "toys-arch",
+      "toys-bus"
+    ],
+    "hardDistractors": [
+      "toys-bus",
+      "toys-train",
+      "toys-tower",
+      "toys-car",
+      "toys-brick"
+    ],
+    "easyDistractors": [
+      "toys-cube",
+      "toys-car",
+      "toys-tower"
+    ]
+  },
+  {
+    "id": "toys-cube",
+    "name": "Кубик",
+    "category": "В игровой комнате",
+    "properties": [
+      "жёлтый",
+      "В игровой комнате",
+      "Подходит для игры в строительство.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в строительство.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/toys-cube.svg",
+    "distractors": [
+      "toys-boat",
+      "toys-bus",
+      "toys-train",
+      "toys-tower",
+      "toys-car"
+    ],
+    "hardDistractors": [
+      "toys-car",
+      "toys-brick",
+      "toys-arch",
+      "toys-bus",
+      "toys-train"
+    ],
+    "easyDistractors": [
+      "toys-boat",
+      "toys-bus",
+      "toys-arch"
+    ]
+  },
+  {
+    "id": "toys-brick",
+    "name": "Кирпичик конструктора",
+    "category": "В игровой комнате",
+    "properties": [
+      "жёлтый",
+      "В игровой комнате",
+      "Подходит для игры в строительство.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — жёлтый.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в строительство.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/toys-brick.svg",
+    "distractors": [
+      "toys-train",
+      "toys-car",
+      "toys-boat",
+      "toys-arch",
+      "toys-bus"
+    ],
+    "hardDistractors": [
+      "toys-bus",
+      "toys-cube",
+      "toys-tower",
+      "toys-car",
+      "toys-boat"
+    ],
+    "easyDistractors": [
+      "toys-train",
+      "toys-car",
+      "toys-tower"
+    ]
+  },
+  {
+    "id": "toys-arch",
+    "name": "Арка",
+    "category": "В игровой комнате",
+    "properties": [
+      "синий",
+      "В игровой комнате",
+      "Подходит для игры в строительство.",
+      "Сделано из дерева."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в строительство.",
+      "Сделано из дерева."
+    ],
+    "image": "/assets/clues/toys-arch.svg",
+    "distractors": [
+      "toys-bus",
+      "toys-car",
+      "toys-boat",
+      "toys-brick",
+      "toys-train"
+    ],
+    "hardDistractors": [
+      "toys-train",
+      "toys-cube",
+      "toys-tower",
+      "toys-car",
+      "toys-boat"
+    ],
+    "easyDistractors": [
+      "toys-bus",
+      "toys-car",
+      "toys-tower"
+    ]
+  },
+  {
+    "id": "toys-tower",
+    "name": "Башня",
+    "category": "В игровой комнате",
+    "properties": [
+      "синий",
+      "В игровой комнате",
+      "Подходит для игры в строительство.",
+      "Сделано из пластика."
+    ],
+    "clues": [
+      "Основной цвет — синий.",
+      "Обычно находится здесь: в игровой комнате.",
+      "Подходит для игры в строительство.",
+      "Сделано из пластика."
+    ],
+    "image": "/assets/clues/toys-tower.svg",
+    "distractors": [
+      "toys-car",
+      "toys-bus",
+      "toys-train",
+      "toys-cube",
+      "toys-boat"
+    ],
+    "hardDistractors": [
+      "toys-boat",
+      "toys-brick",
+      "toys-arch",
+      "toys-bus",
+      "toys-train"
+    ],
+    "easyDistractors": [
+      "toys-car",
+      "toys-bus",
+      "toys-arch"
+    ]
+  },
+  {
+    "id": "bath-sponge",
+    "name": "Губка",
+    "category": "В ванной",
+    "properties": [
+      "белый",
+      "В ванной",
+      "Помогает вымыться.",
+      "Сделано из мягкого материала."
+    ],
+    "clues": [
+      "Основной цвет — белый.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает вымыться.",
+      "Сделано из мягкого материала."
+    ],
+    "image": "/assets/clues/bath-sponge.svg",
+    "distractors": [
+      "bath-bin",
+      "bath-bottle",
+      "bath-basket",
+      "bath-rag",
+      "bath-soap"
+    ],
+    "hardDistractors": [
+      "bath-soap",
+      "bath-cloth",
+      "bath-towel",
+      "bath-bottle",
+      "bath-basket"
+    ],
+    "easyDistractors": [
+      "bath-bin",
+      "bath-bottle",
+      "bath-towel"
+    ]
+  },
+  {
+    "id": "bath-soap",
+    "name": "Мыло",
+    "category": "В ванной",
+    "properties": [
+      "белый",
+      "В ванной",
+      "Помогает вымыться.",
+      "Сделано из твёрдого материала."
+    ],
+    "clues": [
+      "Основной цвет — белый.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает вымыться.",
+      "Сделано из твёрдого материала."
+    ],
+    "image": "/assets/clues/bath-soap.svg",
+    "distractors": [
+      "bath-rag",
+      "bath-cloth",
+      "bath-towel",
+      "bath-bin",
+      "bath-sponge"
+    ],
+    "hardDistractors": [
+      "bath-sponge",
+      "bath-bottle",
+      "bath-basket",
+      "bath-cloth",
+      "bath-towel"
+    ],
+    "easyDistractors": [
+      "bath-rag",
+      "bath-cloth",
+      "bath-basket"
+    ]
+  },
+  {
+    "id": "bath-cloth",
+    "name": "Мочалка",
+    "category": "В ванной",
+    "properties": [
+      "голубой",
+      "В ванной",
+      "Помогает вымыться.",
+      "Сделано из мягкого материала."
+    ],
+    "clues": [
+      "Основной цвет — голубой.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает вымыться.",
+      "Сделано из мягкого материала."
+    ],
+    "image": "/assets/clues/bath-cloth.svg",
+    "distractors": [
+      "bath-basket",
+      "bath-soap",
+      "bath-towel",
+      "bath-bin",
+      "bath-sponge"
+    ],
+    "hardDistractors": [
+      "bath-sponge",
+      "bath-bottle",
+      "bath-rag",
+      "bath-soap",
+      "bath-towel"
+    ],
+    "easyDistractors": [
+      "bath-basket",
+      "bath-soap",
+      "bath-rag"
+    ]
+  },
+  {
+    "id": "bath-bottle",
+    "name": "Флакон шампуня",
+    "category": "В ванной",
+    "properties": [
+      "голубой",
+      "В ванной",
+      "Помогает вымыться.",
+      "Сделано из твёрдого материала."
+    ],
+    "clues": [
+      "Основной цвет — голубой.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает вымыться.",
+      "Сделано из твёрдого материала."
+    ],
+    "image": "/assets/clues/bath-bottle.svg",
+    "distractors": [
+      "bath-towel",
+      "bath-sponge",
+      "bath-basket",
+      "bath-rag",
+      "bath-soap"
+    ],
+    "hardDistractors": [
+      "bath-soap",
+      "bath-cloth",
+      "bath-bin",
+      "bath-sponge",
+      "bath-basket"
+    ],
+    "easyDistractors": [
+      "bath-towel",
+      "bath-sponge",
+      "bath-bin"
+    ]
+  },
+  {
+    "id": "bath-towel",
+    "name": "Полотенце",
+    "category": "В ванной",
+    "properties": [
+      "белый",
+      "В ванной",
+      "Помогает навести порядок.",
+      "Сделано из мягкого материала."
+    ],
+    "clues": [
+      "Основной цвет — белый.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает навести порядок.",
+      "Сделано из мягкого материала."
+    ],
+    "image": "/assets/clues/bath-towel.svg",
+    "distractors": [
+      "bath-bottle",
+      "bath-soap",
+      "bath-cloth",
+      "bath-bin",
+      "bath-sponge"
+    ],
+    "hardDistractors": [
+      "bath-sponge",
+      "bath-basket",
+      "bath-rag",
+      "bath-soap",
+      "bath-cloth"
+    ],
+    "easyDistractors": [
+      "bath-bottle",
+      "bath-soap",
+      "bath-rag"
+    ]
+  },
+  {
+    "id": "bath-basket",
+    "name": "Корзина для белья",
+    "category": "В ванной",
+    "properties": [
+      "белый",
+      "В ванной",
+      "Помогает навести порядок.",
+      "Сделано из твёрдого материала."
+    ],
+    "clues": [
+      "Основной цвет — белый.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает навести порядок.",
+      "Сделано из твёрдого материала."
+    ],
+    "image": "/assets/clues/bath-basket.svg",
+    "distractors": [
+      "bath-cloth",
+      "bath-sponge",
+      "bath-bottle",
+      "bath-rag",
+      "bath-soap"
+    ],
+    "hardDistractors": [
+      "bath-soap",
+      "bath-towel",
+      "bath-bin",
+      "bath-sponge",
+      "bath-bottle"
+    ],
+    "easyDistractors": [
+      "bath-cloth",
+      "bath-sponge",
+      "bath-bin"
+    ]
+  },
+  {
+    "id": "bath-rag",
+    "name": "Тряпка",
+    "category": "В ванной",
+    "properties": [
+      "голубой",
+      "В ванной",
+      "Помогает навести порядок.",
+      "Сделано из мягкого материала."
+    ],
+    "clues": [
+      "Основной цвет — голубой.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает навести порядок.",
+      "Сделано из мягкого материала."
+    ],
+    "image": "/assets/clues/bath-rag.svg",
+    "distractors": [
+      "bath-soap",
+      "bath-sponge",
+      "bath-bottle",
+      "bath-basket",
+      "bath-cloth"
+    ],
+    "hardDistractors": [
+      "bath-cloth",
+      "bath-towel",
+      "bath-bin",
+      "bath-sponge",
+      "bath-bottle"
+    ],
+    "easyDistractors": [
+      "bath-soap",
+      "bath-sponge",
+      "bath-bin"
+    ]
+  },
+  {
+    "id": "bath-bin",
+    "name": "Ведро",
+    "category": "В ванной",
+    "properties": [
+      "голубой",
+      "В ванной",
+      "Помогает навести порядок.",
+      "Сделано из твёрдого материала."
+    ],
+    "clues": [
+      "Основной цвет — голубой.",
+      "Обычно находится здесь: в ванной.",
+      "Помогает навести порядок.",
+      "Сделано из твёрдого материала."
+    ],
+    "image": "/assets/clues/bath-bin.svg",
+    "distractors": [
+      "bath-sponge",
+      "bath-soap",
+      "bath-cloth",
+      "bath-towel",
+      "bath-bottle"
+    ],
+    "hardDistractors": [
+      "bath-bottle",
+      "bath-basket",
+      "bath-rag",
+      "bath-soap",
+      "bath-cloth"
+    ],
+    "easyDistractors": [
+      "bath-sponge",
+      "bath-soap",
+      "bath-rag"
+    ]
+  }
+]

@@ -1,3 +1,8 @@
+[data-game="witnesses"] {
+  --light: #d78a42;
+  --deep: #86412e;
+  --accent: #fff0b5;
+}
 .witness-picture {
   display: block;
   width: 100%;

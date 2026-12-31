@@ -5,6 +5,7 @@ from uuid import uuid4
 
 from .games.base import Action, GameSession, Invalid, Settings, View, require
 from .games.cipher import Cipher
+from .games.clues import Clues
 from .games.registry import GAMES
 from .games.witnesses import Witnesses
 
@@ -42,6 +43,7 @@ class Room:
         self.requested = False
         self.last_tv: float | None = None
         self.history: list[str] = []
+        self.recent_clues: list[str] = []
         self.achievements = 0
         self.rotations = dict.fromkeys(GAMES, 0)
         self.pending: list[tuple[str, View]] = []
@@ -127,13 +129,17 @@ class Room:
         p.offline = None if online else t
         if not self.host and online:
             self.host = pid
-        if isinstance(self.game, Cipher) and self.phase in ("PLAYING", "PAUSED", "COUNTDOWN"):
+        if isinstance(self.game, (Cipher, Clues)) and self.phase in (
+            "PLAYING",
+            "PAUSED",
+            "COUNTDOWN",
+        ):
             self.game.availability(
                 {p for p in self.game.players if self.players[p].offline is None},
                 t - self.start if self.phase == "PLAYING" else self.elapsed,
             )
         if not online and p.status == "active" and self.phase == "PLAYING":
-            if self.settings.pace == 0 and not isinstance(self.game, (Cipher, Witnesses)):
+            if self.settings.pace == 0 and not isinstance(self.game, (Cipher, Clues, Witnesses)):
                 self._pause(t, "Игрок переподключается")
             else:
                 self.requested = True
@@ -156,13 +162,13 @@ class Room:
             self.start -= self.elapsed
             self._phase("PLAYING")
             self.rev += 1
-            if not isinstance(self.game, (Cipher, Witnesses)) and any(
+            if not isinstance(self.game, (Cipher, Clues, Witnesses)) and any(
                 self.players[k].offline is not None for k in self.game.players
             ):
                 self._pause(t, "Ждём подключения")
         if self.phase == "PLAYING":
             before = (self.game.phase, self.game.board.get("change"))
-            if isinstance(self.game, Cipher):
+            if isinstance(self.game, (Cipher, Clues)):
                 self.game.availability(
                     {p for p in self.game.players if self.players[p].offline is None},
                     t - self.start,
@@ -237,6 +243,9 @@ class Room:
                 secrets.randbits(64),
                 self.rotations[self.game_id],
             )
+            if isinstance(self.game, Clues):
+                self.game.avoid_recent(self.recent_clues)
+                self.recent_clues = (self.recent_clues + [c.id for c in self.game.cards])[-20:]
             self.start = t + 3
             self.elapsed = 0
             self._phase("COUNTDOWN")
@@ -246,7 +255,7 @@ class Room:
             self._pause(t, "Пауза")
         elif cmd == "resume" and admin and self.phase == "PAUSED":
             require(
-                isinstance(self.game, (Cipher, Witnesses))
+                isinstance(self.game, (Cipher, Clues, Witnesses))
                 or all(p.offline is None or p.status != "active" for p in self.players.values()),
                 "WAIT",
             )

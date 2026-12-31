@@ -170,3 +170,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
+
+## Угадай по подсказкам
+
+`frontend/public/assets/clues/*.svg` — 40 оригинальных векторных рисунков проекта: кухонная утварь, принадлежности для стола, сада, игровой комнаты и ванной. Созданы из геометрических контуров, сторонние изображения и шрифты не использованы.

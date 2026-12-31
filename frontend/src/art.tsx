@@ -166,6 +166,7 @@ export function Avatar({ n }: { n: number }) {
   );
 }
 const covers: Record<string, LucideIcon> = {
+  clues: Brain,
   cipher: KeyRound,
   sync: LockKeyhole,
   news: Newspaper,
