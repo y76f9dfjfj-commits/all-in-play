@@ -4,6 +4,7 @@ import sqlite3
 from collections import deque
 from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager, suppress
+from pathlib import Path
 from time import monotonic
 from typing import Literal
 
@@ -308,7 +309,9 @@ def create_app(cfg: Config, clock: Callable[[], float] = monotonic) -> FastAPI:
         return FileResponse("frontend/dist/index.html")
 
     for folder in ("assets", "photos"):
-        app.mount("/" + folder, StaticFiles(directory="frontend/dist/" + folder, check_dir=False))
+        directory = Path("frontend/dist") / folder
+        if directory.is_dir():
+            app.mount("/" + folder, StaticFiles(directory=directory))
     return app
 
 
