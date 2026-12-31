@@ -1,11 +1,13 @@
 import secrets
 from dataclasses import dataclass
+from random import Random
 from time import time
 from uuid import uuid4
 
 from .games.base import Action, GameSession, Invalid, Settings, View, require
 from .games.cipher import Cipher
 from .games.clues import Clues
+from .games.quiz import Quiz, make_packs
 from .games.registry import GAMES
 from .games.witnesses import Witnesses
 
@@ -44,6 +46,8 @@ class Room:
         self.last_tv: float | None = None
         self.history: list[str] = []
         self.recent_clues: list[str] = []
+        self.quiz_packs: list[list[View]] = []
+        self.quiz_teams: dict[str, str] = {}
         self.achievements = 0
         self.rotations = dict.fromkeys(GAMES, 0)
         self.pending: list[tuple[str, View]] = []
@@ -74,6 +78,7 @@ class Room:
 
     def _select(self, gid: str) -> None:
         require(gid in GAMES)
+        self.quiz_teams = {}
         self.game_id = gid
         self.game = None
         self.round_id = ""
@@ -129,7 +134,7 @@ class Room:
         p.offline = None if online else t
         if not self.host and online:
             self.host = pid
-        if isinstance(self.game, (Cipher, Clues)) and self.phase in (
+        if isinstance(self.game, (Cipher, Clues, Quiz)) and self.phase in (
             "PLAYING",
             "PAUSED",
             "COUNTDOWN",
@@ -139,7 +144,9 @@ class Room:
                 t - self.start if self.phase == "PLAYING" else self.elapsed,
             )
         if not online and p.status == "active" and self.phase == "PLAYING":
-            if self.settings.pace == 0 and not isinstance(self.game, (Cipher, Clues, Witnesses)):
+            if self.settings.pace == 0 and not isinstance(
+                self.game, (Cipher, Clues, Quiz, Witnesses)
+            ):
                 self._pause(t, "Игрок переподключается")
             else:
                 self.requested = True
@@ -162,13 +169,13 @@ class Room:
             self.start -= self.elapsed
             self._phase("PLAYING")
             self.rev += 1
-            if not isinstance(self.game, (Cipher, Clues, Witnesses)) and any(
+            if not isinstance(self.game, (Cipher, Clues, Quiz, Witnesses)) and any(
                 self.players[k].offline is not None for k in self.game.players
             ):
                 self._pause(t, "Ждём подключения")
         if self.phase == "PLAYING":
             before = (self.game.phase, self.game.board.get("change"))
-            if isinstance(self.game, (Cipher, Clues)):
+            if isinstance(self.game, (Cipher, Clues, Quiz)):
                 self.game.availability(
                     {p for p in self.game.players if self.players[p].offline is None},
                     t - self.start,
@@ -221,6 +228,16 @@ class Room:
         elif cmd == "set_participation" and player and self.phase == "RULES":
             require(a.value in ("ready", "skipping"))
             player.status = a.value
+        elif cmd == "join_team" and player and self.phase == "RULES" and self.game_id == "quiz":
+            require(player.status == "ready" and a.value in ("owls", "snowmen"))
+            self.quiz_teams[pid] = a.value
+        elif cmd == "shuffle_teams" and host and self.phase == "RULES" and self.game_id == "quiz":
+            roster = [
+                k for k, v in self.players.items() if v.offline is None and v.status == "ready"
+            ]
+            require(len(roster) == 4, "NEED_PLAYERS")
+            Random(secrets.randbits(64)).shuffle(roster)
+            self.quiz_teams = {p: "owls" if i < 2 else "snowmen" for i, p in enumerate(roster)}
         elif cmd == "choose_settings" and host and self.phase == "RULES" and a.settings:
             require(not a.settings.competitive or GAMES[self.game_id].competition)
             require(
@@ -234,6 +251,12 @@ class Room:
             roster = [k for k, v in online.items() if v.status == "ready"]
             require(len(roster) >= 2, "NEED_PLAYERS")
             require(a.confirmed or all(v.status != "undecided" for v in online.values()), "CONFIRM")
+            if self.game_id == "quiz" and len(roster) == 4:
+                require(
+                    all(p in self.quiz_teams for p in roster)
+                    and sum(self.quiz_teams.get(p) == "owls" for p in roster) == 2,
+                    "NEED_TEAMS",
+                )
             for k, v in self.players.items():
                 v.status = "active" if k in roster else "spectating"
             self.round_id = uuid4().hex
@@ -246,6 +269,11 @@ class Room:
             if isinstance(self.game, Clues):
                 self.game.avoid_recent(self.recent_clues)
                 self.recent_clues = (self.recent_clues + [c.id for c in self.game.cards])[-20:]
+            if isinstance(self.game, Quiz):
+                if not self.quiz_packs:
+                    self.quiz_packs = make_packs(Random(secrets.randbits(64)))
+                teams = {p: self.quiz_teams[p] if len(roster) == 4 else "owls" for p in roster}
+                self.game.configure(self.quiz_packs.pop(0), teams)
             self.start = t + 3
             self.elapsed = 0
             self._phase("COUNTDOWN")
@@ -255,7 +283,7 @@ class Room:
             self._pause(t, "Пауза")
         elif cmd == "resume" and admin and self.phase == "PAUSED":
             require(
-                isinstance(self.game, (Cipher, Clues, Witnesses))
+                isinstance(self.game, (Cipher, Clues, Quiz, Witnesses))
                 or all(p.offline is None or p.status != "active" for p in self.players.values()),
                 "WAIT",
             )
@@ -326,6 +354,8 @@ class Room:
             )
             if pid in self.game.players:
                 personal = self.game.private(pid)
+        if self.game_id == "quiz" and self.phase == "RULES":
+            board = {"teams": self.quiz_teams.copy()}
         if self.game and self.phase == "RESULTS":
             board = self.game.result()
         return {

@@ -1,3 +1,4 @@
+import { QuizTeams, quizTeams } from "./quiz";
 import { Monster } from "./creative";
 import { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
@@ -230,21 +231,26 @@ function Settings({ s, send, info }: Props) {
       <summary>
         <Settings2 /> Настройки
       </summary>
-      {(["level", "pace"] as const).map((key) => (
-        <label key={key}>
-          {key === "level" ? "Сложность" : "Темп"}
-          <select value={o[key]} onChange={(e) => change(key, +e.target.value)}>
-            {(key === "level"
-              ? ["Лёгкая", "Обычная", "Сложная"]
-              : ["Спокойный", "Обычный", "Быстрый"]
-            ).map((x, i) => (
-              <option key={i} value={i}>
-                {x}
-              </option>
-            ))}
-          </select>
-        </label>
-      ))}
+      {(["level", "pace"] as const)
+        .filter((key) => id !== "quiz" || key !== "level")
+        .map((key) => (
+          <label key={key}>
+            {key === "level" ? "Сложность" : "Темп"}
+            <select
+              value={o[key]}
+              onChange={(e) => change(key, +e.target.value)}
+            >
+              {(key === "level"
+                ? ["Лёгкая", "Обычная", "Сложная"]
+                : ["Спокойный", "Обычный", "Быстрый"]
+              ).map((x, i) => (
+                <option key={i} value={i}>
+                  {x}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
       {["factory", "potion", "treasure"].includes(id) && (
         <label>
           Время
@@ -313,8 +319,12 @@ function Round(props: Props & { seconds: number }) {
         <h2>{tv ? g.goal : g.hint}</h2>
         <p>
           {["Спокойный", "Обычный", "Быстрый"][u.settings.pace]} темп ·{" "}
-          {["Лёгкая", "Обычная", "Сложная"][u.settings.level]} сложность{" "}
-          {u.settings.competitive ? "· Соревнование" : ""}
+          {
+            ["Лёгкая", "Обычная", "Сложная"][
+              id === "quiz" ? 0 : u.settings.level
+            ]
+          }{" "}
+          сложность {u.settings.competitive ? "· Соревнование" : ""}
         </p>
         {!tv && (
           <div className="grid">
@@ -330,12 +340,29 @@ function Round(props: Props & { seconds: number }) {
           </div>
         )}
         <People s={s} send={send} />
+        {id === "quiz" && <QuizTeams s={s} send={send} />}
         {host && (
           <>
             <Settings {...props} />
             <button
               className="primary"
-              disabled={active < 2}
+              disabled={
+                active < 2 ||
+                (id === "quiz" &&
+                  active === 4 &&
+                  (u.players.filter(
+                    (p) =>
+                      p.online &&
+                      p.status === "ready" &&
+                      b.teams[p.id] === "owls",
+                  ).length !== 2 ||
+                    u.players.filter(
+                      (p) =>
+                        p.online &&
+                        p.status === "ready" &&
+                        b.teams[p.id] === "snowmen",
+                    ).length !== 2))
+              }
               onClick={() => send("start_round", { confirmed: waiting })}
             >
               {waiting && active >= 2
@@ -365,17 +392,25 @@ function Round(props: Props & { seconds: number }) {
         <h1>
           {u.aborted
             ? "Раунд завершён"
-            : b.target
-              ? ratio >= 1
-                ? "Идеально!"
-                : ratio >= 0.85
-                  ? "Суперкоманда!"
-                  : ratio >= 0.6
-                    ? "Отличная команда!"
-                    : "Попробовали!"
-              : "Вот что получилось!"}
+            : id === "quiz"
+              ? b.title
+              : b.target
+                ? ratio >= 1
+                  ? "Идеально!"
+                  : ratio >= 0.85
+                    ? "Суперкоманда!"
+                    : ratio >= 0.6
+                      ? "Отличная команда!"
+                      : "Попробовали!"
+                : "Вот что получилось!"}
         </h1>
-        {b.target > 0 && (
+        {id === "quiz" &&
+          Object.entries(b.scores).map(([team, score]) => (
+            <h2 key={team}>
+              {quizTeams[team]} · {String(score)} / 20
+            </h2>
+          ))}
+        {id !== "quiz" && b.target > 0 && (
           <h2>
             {id === "cipher" && `Открыто ${b.score} из 3 замков · `}
             {b.score} / {b.target} · {Math.round(ratio * 100)}% цели{" "}
@@ -456,7 +491,7 @@ function Round(props: Props & { seconds: number }) {
           {g.title} {b.total > 1 && b.number + "/" + b.total}
         </strong>
         <span className="pill">{seconds} с</span>
-        {b.target > 0 && (
+        {id !== "quiz" && b.target > 0 && (
           <span>
             {b.score} / {b.target}
           </span>
@@ -510,6 +545,9 @@ function App() {
   const cipherCells =
     s?.public.board.openedSymbols?.filter((x: number | null) => x !== null)
       .length ?? 0;
+  const quizQuestion = s?.public.board.questionId;
+  const quizCorrect = s?.public.board.correct;
+  const quizAnswers = s?.public.board.teamAnswers;
   const cipherLock = s?.public.board.lockIndex;
   const cipherSuccess = s?.public.board.success;
   const gameId = s?.public.gameId,
@@ -520,6 +558,7 @@ function App() {
     stage,
     cipherCells,
     cipherLock,
+    quizQuestion,
     online,
   });
   useEffect(() => {
@@ -530,8 +569,37 @@ function App() {
       stage,
       cipherCells,
       cipherLock,
+      quizQuestion:
+        quizQuestion ??
+        (previous.roundId === roundId ? previous.quizQuestion : undefined),
       online,
     };
+    if (gameId === "quiz") {
+      if (
+        !tv ||
+        !sound ||
+        !online ||
+        !previous.online ||
+        previous.roundId !== roundId
+      )
+        return;
+      if (phase === "RESULTS" && previous.phase !== "RESULTS") effect(770);
+      else if (
+        phase === "PLAYING" &&
+        stage === "active" &&
+        quizQuestion !== previous.quizQuestion
+      )
+        effect(380);
+      else if (
+        phase === "PLAYING" &&
+        stage === "reveal" &&
+        previous.phase === "PLAYING" &&
+        previous.stage !== "reveal" &&
+        Object.values(quizAnswers || {}).includes(String(quizCorrect))
+      )
+        effect(610);
+      return;
+    }
     if (gameId === "clues") {
       if (
         !tv ||
@@ -597,6 +665,9 @@ function App() {
     cipherCells,
     cipherLock,
     cipherSuccess,
+    quizQuestion,
+    quizCorrect,
+    quizAnswers,
   ]);
   const u = s?.public,
     me = u?.players.find((p) => p.id === s?.me);

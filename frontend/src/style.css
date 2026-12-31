@@ -252,6 +252,16 @@ header {
   border-radius: 2em;
   padding: 5px 10px;
 }
+[data-game="quiz"] {
+  --light: #b85b9b;
+  --deep: #672b68;
+  --accent: #ffe3a3;
+}
+[data-game="clues"] {
+  --light: #329b91;
+  --deep: #20546b;
+  --accent: #c8fff0;
+}
 [data-game="sync"] {
   --light: #9474fc;
   --deep: #4931a4;

@@ -1,3 +1,4 @@
+import { Quiz } from "./quiz";
 import { Clues } from "./clues";
 import { Witnesses } from "./witnesses";
 import { Cipher } from "./cipher";
@@ -13,6 +14,7 @@ export function Game({ s, send }: { s: Snapshot; send: Send }) {
   const { board: b, players, gameId: id } = s.public,
     v = s.private;
   const reveal = b.stage === "reveal";
+  if (id === "quiz") return <Quiz s={s} send={send} />;
   if (id === "clues") return <Clues s={s} send={send} />;
   if (id === "witnesses") return <Witnesses key={`${s.roundId}-${b.number}`} s={s} send={send} />;
   if (id === "cipher") return <Cipher s={s} send={send} />;
