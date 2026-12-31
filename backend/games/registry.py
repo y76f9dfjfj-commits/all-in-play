@@ -1,5 +1,6 @@
 from .base import GameDefinition
 from .cipher import Cipher
+from .clues import Clues
 from .creature import Creature
 from .factory import Factory
 from .memory import Memory
@@ -11,6 +12,12 @@ from .treasure import Treasure
 from .witnesses import Witnesses
 
 GAMES = {
+    "clues": GameDefinition(
+        "Угадай по подсказкам",
+        "Обсудите личные подсказки и угадайте пять предметов вместе.",
+        "Расскажи свои подсказки вслух и подтвердите одинаковый ответ. Две общие попытки.",
+        Clues,
+    ),
     "witnesses": GameDefinition(
         "Свидетели",
         "Запомните праздничные сценки и восстановите детали вместе.",

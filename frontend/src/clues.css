@@ -1,0 +1,69 @@
+.clues-game {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+.clues-game h2,
+.clues-game p {
+  margin: 0;
+}
+.clues-hidden {
+  margin: auto;
+  border: 3px dashed #e2bf79;
+  border-radius: 16px;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+}
+.clues-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.clues-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 64px;
+  padding: 10px;
+  border-radius: 16px;
+  background: #ffffff10;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.clues-option img {
+  width: 70px;
+  height: 70px;
+}
+.clues-personal {
+  margin: 0;
+  padding-left: 24px;
+  font-size: 24px;
+}
+.clues-reveal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+.clues-reveal > img {
+  width: clamp(100px, 18vw, 220px);
+}
+.clues-reveal ul {
+  padding-left: 24px;
+}
+.tv .clues-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tv .clues-option {
+  flex-direction: row;
+  font-size: clamp(20px, 2vw, 30px);
+}
+.tv .clues-reveal {
+  font-size: 26px;
+}
