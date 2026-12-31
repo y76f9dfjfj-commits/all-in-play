@@ -118,13 +118,19 @@ test("Подсказки: полный раунд 2/3/4, ошибки, звук,
       )!.id;
       if (i === 1) {
         await expect(tv.locator(".clues-option img").first()).toBeVisible();
-        expect(
-          await tv
-            .locator(".clues-option img")
-            .evaluateAll((images) =>
-              images.every((img) => (img as HTMLImageElement).naturalWidth > 0),
+        const images = tv.locator(".clues-option img");
+        await expect(images).toHaveCount(n === 2 ? 4 : 6);
+        await expect
+          .poll(() =>
+            images.evaluateAll((elements) =>
+              elements.every(
+                (img) =>
+                  (img as HTMLImageElement).complete &&
+                  (img as HTMLImageElement).naturalWidth > 0,
+              ),
             ),
-        ).toBeTruthy();
+          )
+          .toBeTruthy();
         const box = await tv.locator(".clues-game").boundingBox();
         expect(box!.y + box!.height).toBeLessThan(720);
         expect(
