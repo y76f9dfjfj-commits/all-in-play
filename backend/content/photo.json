@@ -886,5 +886,1596 @@
     "height": 1065,
     "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
     "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "c3027291034e.jpg",
+    "answer": "Груша",
+    "distractors": [
+      "Яблоко",
+      "Айва",
+      "Авокадо",
+      "Инжир",
+      "Лимон"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1950,
+    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "b0265865424d.jpg",
+    "answer": "Виноград",
+    "distractors": [
+      "Смородина",
+      "Черника",
+      "Слива",
+      "Оливки",
+      "Крыжовник"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "file": "38d65b5dd437.jpg",
+    "answer": "Персик",
+    "distractors": [
+      "Абрикос",
+      "Нектарин",
+      "Слива",
+      "Яблоко",
+      "Манго"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1977,
+    "source": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "2b41c5353faf.jpg",
+    "answer": "Вишня",
+    "distractors": [
+      "Черешня",
+      "Клюква",
+      "Смородина",
+      "Шиповник",
+      "Помидор"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1854,
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "f61bec649123.jpg",
+    "answer": "Авокадо",
+    "distractors": [
+      "Груша",
+      "Лайм",
+      "Огурец",
+      "Манго",
+      "Фейхоа"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1600,
+    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "620cd839e58e.jpg",
+    "answer": "Кокос",
+    "distractors": [
+      "Киви",
+      "Орех",
+      "Картофель",
+      "Каштан",
+      "Дыня"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1916,
+    "source": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "f33dd82f73c7.jpg",
+    "answer": "Манго",
+    "distractors": [
+      "Персик",
+      "Папайя",
+      "Груша",
+      "Лимон",
+      "Дыня"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "e3a041e8f00c.jpg",
+    "answer": "Баклажан",
+    "distractors": [
+      "Слива",
+      "Перец",
+      "Кабачок",
+      "Свёкла",
+      "Огурец"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1397,
+    "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "284fbfe6c5ca.jpg",
+    "answer": "Лук",
+    "distractors": [
+      "Чеснок",
+      "Репа",
+      "Свёкла",
+      "Гранат",
+      "Редис"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1280,
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "1acfc269fa43.jpg",
+    "answer": "Картофель",
+    "distractors": [
+      "Батат",
+      "Имбирь",
+      "Киви",
+      "Камень",
+      "Репа"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 832,
+    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "6e59b491adaf.jpg",
+    "answer": "Кукуруза",
+    "distractors": [
+      "Пшеница",
+      "Ананас",
+      "Горох",
+      "Початок рогоза",
+      "Гранат"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1744,
+    "source": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "3d72a662d02c.jpg",
+    "answer": "Грибы",
+    "distractors": [
+      "Булочки",
+      "Камни",
+      "Каштаны",
+      "Ракушки",
+      "Орехи"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 861,
+    "source": "https://commons.wikimedia.org/wiki/File:Sparrige_Sch%C3%BCppling_(Pholiota_squarrosa).jpg",
+    "licence": "CC BY 3.0"
+  },
+  {
+    "file": "6d2b8ebca036.jpg",
+    "answer": "Грецкий орех",
+    "distractors": [
+      "Миндаль",
+      "Фундук",
+      "Пекан",
+      "Мозг",
+      "Персиковая косточка"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "2e6f55ab647e.jpg",
+    "answer": "Арахис",
+    "distractors": [
+      "Миндаль",
+      "Фасоль",
+      "Фисташка",
+      "Кешью",
+      "Горох"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1902,
+    "source": "https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "bb1b8145de09.jpg",
+    "answer": "Хлеб",
+    "distractors": [
+      "Булочка",
+      "Пирог",
+      "Багет",
+      "Кекс",
+      "Камень"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "fc54c3d13382.jpg",
+    "answer": "Сыр",
+    "distractors": [
+      "Масло",
+      "Губка",
+      "Халва",
+      "Мыло",
+      "Тофу"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "8217bf994800.jpg",
+    "answer": "Яйцо",
+    "distractors": [
+      "Камень",
+      "Мяч",
+      "Жемчуг",
+      "Фасоль",
+      "Шарик"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Huevo_frito.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "f9ef1ca82351.jpg",
+    "answer": "Шоколад",
+    "distractors": [
+      "Кофе",
+      "Карамель",
+      "Какао",
+      "Дерево",
+      "Кожа"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "304eed2af950.jpg",
+    "answer": "Лев",
+    "distractors": [
+      "Тигр",
+      "Пума",
+      "Гепард",
+      "Рысь",
+      "Собака"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 854,
+    "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "175511d819ef.jpg",
+    "answer": "Панда",
+    "distractors": [
+      "Медведь",
+      "Енот",
+      "Скунс",
+      "Барсук",
+      "Коала"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "bafd09956e79.jpg",
+    "answer": "Пингвин",
+    "distractors": [
+      "Гагарка",
+      "Тупик",
+      "Утка",
+      "Чайка",
+      "Баклан"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1920,
+    "source": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "a3e8406e5ed9.jpg",
+    "answer": "Павлин",
+    "distractors": [
+      "Фазан",
+      "Попугай",
+      "Индюк",
+      "Колибри",
+      "Тетерев"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 784,
+    "source": "https://commons.wikimedia.org/wiki/File:Peacock_Plumage.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "ecd175c361e2.jpg",
+    "answer": "Сова",
+    "distractors": [
+      "Орёл",
+      "Сокол",
+      "Козодой",
+      "Кот",
+      "Ястреб"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1920,
+    "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "05ba558bed32.jpg",
+    "answer": "Лягушка",
+    "distractors": [
+      "Жаба",
+      "Ящерица",
+      "Тритон",
+      "Хамелеон",
+      "Черепаха"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 914,
+    "source": "https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_(49661076226).jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "a76f4236046f.jpg",
+    "answer": "Черепаха",
+    "distractors": [
+      "Крокодил",
+      "Броненосец",
+      "Улитка",
+      "Ящерица",
+      "Камень"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 720,
+    "source": "https://commons.wikimedia.org/wiki/File:Turtle_diversity.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "c87edfa54ffe.jpg",
+    "answer": "Улитка",
+    "distractors": [
+      "Слизень",
+      "Ракушка",
+      "Черепаха",
+      "Гусеница",
+      "Аммонит"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Snail.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "227c86d670e2.jpg",
+    "answer": "Белка",
+    "distractors": [
+      "Лиса",
+      "Бурундук",
+      "Куница",
+      "Соня",
+      "Кролик"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1280,
+    "source": "https://commons.wikimedia.org/wiki/File:Sciuridae.jpg",
+    "licence": "CC BY 3.0"
+  },
+  {
+    "file": "4319f7f1ff83.jpg",
+    "answer": "Часы",
+    "distractors": [
+      "Компас",
+      "Барометр",
+      "Спидометр",
+      "Таймер",
+      "Медаль"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1751,
+    "source": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+    "licence": "CC0"
+  },
+  {
+    "file": "b6e87bfb0836.jpg",
+    "answer": "Зонт",
+    "distractors": [
+      "Парашют",
+      "Тент",
+      "Абажур",
+      "Медуза",
+      "Веер"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "156dbe469eb7.jpg",
+    "answer": "Футбольный мяч",
+    "distractors": [
+      "Волейбольный мяч",
+      "Глобус",
+      "Шлем",
+      "Баскетбольный мяч",
+      "Гандбольный мяч"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 720,
+    "source": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "94d6872ce3fc.jpg",
+    "answer": "Ключ",
+    "distractors": [
+      "Отмычка",
+      "Замок",
+      "Штопор",
+      "Брелок",
+      "Отвёртка"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1165,
+    "source": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "file": "1bd6a5d0539b.jpg",
+    "answer": "Киви",
+    "distractors": [
+      "Лайм",
+      "Крыжовник",
+      "Картофель",
+      "Кокос",
+      "Инжир"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1692,
+    "source": "https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "124ff6a373b3.jpg",
+    "answer": "Миндаль",
+    "distractors": [
+      "Фундук",
+      "Арахис",
+      "Кофе",
+      "Грецкий орех",
+      "Косточка"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "066c1a26a2f3.jpg",
+    "answer": "Пицца",
+    "distractors": [
+      "Пирог",
+      "Лазанья",
+      "Омлет",
+      "Тарт",
+      "Лепёшка"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+    "licence": "CC0"
+  },
+  {
+    "file": "7fef4fd69eea.jpg",
+    "answer": "Зебра",
+    "distractors": [
+      "Тигр",
+      "Окапи",
+      "Лошадь",
+      "Осёл",
+      "Скунс"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Equus_zebra_hartmannae_-_Etosha_2015.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "31524d0234b8.jpg",
+    "answer": "Коала",
+    "distractors": [
+      "Панда",
+      "Ленивец",
+      "Вомбат",
+      "Енот",
+      "Лемур"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1238,
+    "source": "https://commons.wikimedia.org/wiki/File:Koala.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "af76d10d157e.jpg",
+    "answer": "Бабочка",
+    "distractors": [
+      "Мотылёк",
+      "Стрекоза",
+      "Цветок",
+      "Колибри",
+      "Жук"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1280,
+    "source": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "7b6dd0a2f9f0.jpg",
+    "answer": "Велосипед",
+    "distractors": [
+      "Мотоцикл",
+      "Самокат",
+      "Тележка",
+      "Прялка",
+      "Коляска"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg",
+    "licence": "CC BY 2.0"
+  },
+  {
+    "file": "355d4b441366.jpg",
+    "answer": "Яблоко",
+    "distractors": [
+      "Груша",
+      "Персик",
+      "Помидор",
+      "Слива",
+      "Гранат"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1607,
+    "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adam_and_Eve_(Prado)_2.jpg",
+    "licence": "Public domain"
+  },
+  {
+    "file": "409f505a6011.jpg",
+    "answer": "Брокколи",
+    "distractors": [
+      "Цветная капуста",
+      "Дерево",
+      "Салат",
+      "Укроп",
+      "Мох"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 1229,
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli_bloem.jpg",
+    "licence": "CC BY-SA 3.0"
+  },
+  {
+    "file": "9577fc5af1d8.jpg",
+    "answer": "Чеснок",
+    "distractors": [
+      "Лук",
+      "Имбирь",
+      "Фенхель",
+      "Редька",
+      "Инжир"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 810,
+    "source": "https://commons.wikimedia.org/wiki/File:A_garlic_clove_and_its_head.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "bae745ad8eab.jpg",
+    "answer": "Жираф",
+    "distractors": [
+      "Леопард",
+      "Гепард",
+      "Окапи",
+      "Верблюд",
+      "Олень"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 853,
+    "source": "https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_with_young_2_months.jpg",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "file": "98f757c43f2b.jpg",
+    "answer": "Слон",
+    "distractors": [
+      "Носорог",
+      "Бегемот",
+      "Мамонт",
+      "Тапир",
+      "Буйвол"
+    ],
+    "cropStages": [
+      [
+        0.4,
+        0.4,
+        0.2
+      ],
+      [
+        0.3,
+        0.3,
+        0.4
+      ],
+      [
+        0.15,
+        0.15,
+        0.7
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ],
+    "width": 1280,
+    "height": 754,
+    "source": "https://commons.wikimedia.org/wiki/File:2010-kabini-tusker-bark.jpg",
+    "licence": "CC BY-SA 3.0"
   }
 ]
